@@ -1,0 +1,52 @@
+{
+  "rows_after_cleaning": 4009,
+  "features_used": [
+    "model_year",
+    "milage",
+    "brand",
+    "model",
+    "fuel_type",
+    "transmission",
+    "accident"
+  ],
+  "target": "price",
+  "train_rows": 3207,
+  "test_rows": 802,
+  "random_state": 42,
+  "best_model_by_cv_mae": "Extra Trees",
+  "metrics": [
+    {
+      "model": "Median baseline",
+      "cv_mae_mean": 25641.249666846485,
+      "cv_mae_std": 2553.012018231273,
+      "test_mae": 32865.97007481297,
+      "test_rmse": 144218.91711273376,
+      "test_r2": -0.01758965514338584
+    },
+    {
+      "model": "Ridge Regression",
+      "cv_mae_mean": 17614.39679713217,
+      "cv_mae_std": 1343.459601656501,
+      "test_mae": 24735.44005592394,
+      "test_rmse": 137204.1469246241,
+      "test_r2": 0.07899349306945103
+    },
+    {
+      "model": "Random Forest",
+      "cv_mae_mean": 14278.281900467922,
+      "cv_mae_std": 1678.9070529554326,
+      "test_mae": 20895.49750338831,
+      "test_rmse": 134446.88719166192,
+      "test_r2": 0.11563870720128278
+    },
+    {
+      "model": "Extra Trees",
+      "cv_mae_mean": 13650.611961509869,
+      "cv_mae_std": 1382.6982102712836,
+      "test_mae": 20851.408224455707,
+      "test_rmse": 135599.18797127507,
+      "test_r2": 0.10041459597979052
+    }
+  ],
+  "data_note": "Source URL and licence must be confirmed from the original Kaggle page before submission."
+}

@@ -1,0 +1,56 @@
+{
+  "rows": 4009,
+  "columns": 12,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "brand": 0,
+    "model": 0,
+    "model_year": 0,
+    "milage": 0,
+    "fuel_type": 170,
+    "engine": 0,
+    "transmission": 0,
+    "ext_col": 0,
+    "int_col": 0,
+    "accident": 113,
+    "clean_title": 596,
+    "price": 0
+  },
+  "price_summary": {
+    "count": 4009.0,
+    "mean": 44553.190321776005,
+    "std": 78710.635554182,
+    "min": 2000.0,
+    "25%": 17200.0,
+    "50%": 31000.0,
+    "75%": 49990.0,
+    "90%": 79999.0,
+    "95%": 111599.99999999991,
+    "99%": 272713.2800000002,
+    "max": 2954083.0
+  },
+  "mileage_summary": {
+    "count": 4009.0,
+    "mean": 64717.55101022699,
+    "std": 52296.59945944298,
+    "min": 100.0,
+    "25%": 23044.0,
+    "50%": 52775.0,
+    "75%": 94100.0,
+    "max": 405000.0
+  },
+  "unique_values": {
+    "brand": 57,
+    "model": 1898,
+    "model_year": 34,
+    "milage": 2818,
+    "fuel_type": 7,
+    "engine": 1146,
+    "transmission": 62,
+    "ext_col": 319,
+    "int_col": 156,
+    "accident": 2,
+    "clean_title": 1,
+    "price": 1569
+  }
+}

@@ -1,0 +1,803 @@
+model_year,milage,brand,model,fuel_type,transmission,accident,actual_price,predicted_price,absolute_error
+2018,50992,Lexus,IS 300 Base,Gasoline,A/T,At least 1 accident or damage reported,28000.0,30500.422777777774,2500.422777777774
+2004,64500,Chevrolet,Impala Base,Gasoline,A/T,None reported,5900.0,17997.83888888889,12097.838888888891
+2017,86000,RAM,2500 SLT,Diesel,6-Speed A/T,At least 1 accident or damage reported,41000.0,40068.44305555556,931.5569444444409
+2013,24933,Mercedes-Benz,SL-Class SL 550,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,40250.0,82515.21555555557,42265.215555555566
+2018,18500,Ford,Shelby GT350R Base,Gasoline,M/T,At least 1 accident or damage reported,77999.0,44648.278611111105,33350.721388888895
+2018,85500,GMC,Yukon SLT,Gasoline,A/T,At least 1 accident or damage reported,35899.0,28259.034166666668,7639.965833333332
+2020,10500,Volvo,V60 Cross Country T5,Gasoline,8-Speed A/T,None reported,36000.0,55766.33749999999,19766.337499999987
+2020,10001,Nissan,Titan XD SV,Gasoline,9-Speed Automatic,None reported,47214.0,85084.02166666665,37870.02166666665
+2005,59300,BMW,330 i,Gasoline,M/T,None reported,30900.0,16307.327777777777,14592.672222222223
+2006,110250,Lexus,RX 330 Base,Gasoline,A/T,None reported,11000.0,12425.604325396826,1425.6043253968255
+2014,36812,BMW,Z4 sDrive28i,Gasoline,Transmission w/Dual Shift Mode,None reported,27000.0,38642.15555555556,11642.15555555556
+2002,44168,Chevrolet,Corvette Base,Gasoline,4-Speed A/T,None reported,30000.0,23300.054166666665,6699.945833333335
+2020,92000,Ford,F-150 XLT,Gasoline,10-Speed A/T,None reported,29999.0,35596.580555555556,5597.580555555556
+2022,18385,Honda,Odyssey EX-L,Gasoline,10-Speed A/T,None reported,37950.0,70619.61666666665,32669.616666666654
+2005,93000,Mercedes-Benz,SL-Class SL600 Roadster,Gasoline,A/T,None reported,22500.0,16360.465575396824,6139.534424603176
+2012,19079,Buick,LaCrosse Leather,Hybrid,6-Speed A/T,None reported,15995.0,31693.846388888895,15698.846388888895
+2016,40570,Ford,Mustang GT Premium,Gasoline,6-Speed M/T,At least 1 accident or damage reported,30490.0,28619.32222222222,1870.6777777777788
+2009,25500,Porsche,911 Carrera 4S Cabriolet,Gasoline,6-Speed M/T,None reported,79995.0,60773.77777777777,19221.222222222234
+2014,124705,Dodge,Avenger SE,E85 Flex Fuel,A/T,None reported,6499.0,21152.912500000002,14653.912500000002
+2017,52500,Audi,S7 4.0T Premium Plus,Gasoline,Transmission w/Dual Shift Mode,None reported,39999.0,63267.11777777779,23268.117777777792
+2014,71097,INFINITI,QX70 Base,Gasoline,7-Speed A/T,None reported,18995.0,19598.526984126984,603.5269841269837
+2015,65000,BMW,535 i xDrive,Gasoline,Transmission w/Dual Shift Mode,None reported,24995.0,31101.483611111118,6106.483611111118
+2021,2353,Aston,Martin DBX Base,Gasoline,9-Speed Automatic,None reported,159500.0,92226.66944444444,67273.33055555556
+2020,22000,Mercedes-Benz,AMG GT 53 Base,Hybrid,9-Speed A/T,None reported,83999.0,72230.94,11768.059999999998
+2020,42609,Ford,Explorer XLT,Gasoline,10-Speed Automatic,At least 1 accident or damage reported,32107.0,39392.22777777777,7285.227777777771
+2013,111773,Audi,Q5 2.0T Premium Plus,Gasoline,8-Speed A/T,None reported,17000.0,15365.733333333334,1634.2666666666664
+2018,18000,Maserati,GranTurismo MC,Gasoline,Transmission w/Dual Shift Mode,None reported,67000.0,54604.5464102564,12395.4535897436
+2016,111000,Honda,Civic LX,Gasoline,A/T,None reported,13000.0,16536.447817460317,3536.4478174603173
+2017,161000,Ford,Explorer XLT,Gasoline,6-Speed A/T,None reported,17500.0,20351.243055555555,2851.2430555555547
+2017,44300,MINI,Hardtop Cooper S,Gasoline,6-Speed M/T,None reported,20784.0,26669.94166666666,5885.941666666658
+2021,21600,Tesla,Model 3 Standard Range Plus,,A/T,None reported,31000.0,56920.77065055315,25920.770650553153
+2022,11238,Lexus,RX 350 RX 350 F SPORT Handling,Gasoline,Automatic,None reported,54798.0,52692.025000000016,2105.974999999984
+2010,91545,BMW,335 i,Gasoline,6-Speed A/T,None reported,13000.0,11836.693055555554,1163.3069444444463
+2006,43000,Chrysler,300C SRT8,Gasoline,5-Speed A/T,At least 1 accident or damage reported,19995.0,20259.501388888886,264.50138888888614
+2013,113000,Subaru,Impreza WRX Base,Gasoline,5-Speed M/T,At least 1 accident or damage reported,16000.0,17084.711111111108,1084.711111111108
+2006,190656,Toyota,Sequoia Limited,Gasoline,A/T,At least 1 accident or damage reported,8900.0,9885.434523809525,985.4345238095248
+2004,220450,Toyota,4Runner Sport,Gasoline,A/T,None reported,8550.0,12395.321666666665,3845.321666666665
+2022,7624,Chevrolet,Bolt EUV Premier,,1-Speed Automatic,None reported,31985.0,56803.095833333326,24818.095833333326
+2000,74000,Chevrolet,Monte Carlo SS,Gasoline,4-Speed A/T,None reported,4700.0,15696.640555555558,10996.640555555558
+2006,169000,Chevrolet,Silverado 2500 LT H/D Extended Cab,Diesel,6-Speed A/T,None reported,19500.0,21359.55555555555,1859.555555555551
+2017,139105,Buick,Enclave Premium,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,17550.0,16360.763888888887,1189.2361111111131
+2018,20675,Audi,TT RS 2.5T,Gasoline,Transmission w/Dual Shift Mode,None reported,76000.0,44626.82194444445,31373.178055555552
+2023,1877,Porsche,911 Carrera S,Gasoline,8-Speed A/T,None reported,185950.0,187632.0486111111,1682.048611111095
+2018,32000,Tesla,Model 3 Mid Range,,A/T,None reported,29999.0,39381.560555555574,9382.560555555574
+2013,67522,Porsche,911 Carrera 4,Gasoline,7-Speed A/T,At least 1 accident or damage reported,59500.0,40232.69666666666,19267.303333333337
+2013,111000,Land,Rover Range Rover Sport HSE,Gasoline,6-Speed A/T,At least 1 accident or damage reported,15000.0,12481.593055555555,2518.406944444445
+2017,132269,Ford,F-250 Lariat,E85 Flex Fuel,A/T,None reported,35900.0,26805.516666666663,9094.483333333337
+2020,14000,Mercedes-Benz,Metris Base,Gasoline,7-Speed A/T,None reported,48000.0,103239.33305555557,55239.33305555557
+2021,39105,Ford,Explorer ST,Gasoline,10-Speed Automatic,None reported,44605.0,46515.61777777777,1910.6177777777702
+2014,85000,Chrysler,300 Base,Gasoline,8-Speed A/T,At least 1 accident or damage reported,11250.0,23360.125,12110.125
+2021,68000,Audi,Q7 45 Premium Plus,Gasoline,8-Speed A/T,None reported,36499.0,47078.90416666667,10579.904166666667
+2007,53000,Buick,LaCrosse CX,Gasoline,4-Speed A/T,None reported,6500.0,17571.274603174603,11071.274603174603
+2021,18000,Tesla,Model 3 Long Range,,A/T,None reported,42500.0,43721.61717171718,1221.617171717182
+2012,152000,MINI,Cooper S Base,Gasoline,6-Speed A/T,None reported,9000.0,9775.56666666667,775.5666666666693
+2009,130200,Ford,F-350 Lariat Super Duty Crew Cab,Diesel,5-Speed A/T,None reported,28900.0,21280.170833333334,7619.829166666666
+2014,95000,Dodge,Charger R/T,Gasoline,Transmission w/Dual Shift Mode,None reported,17900.0,19951.147222222222,2051.147222222222
+2017,67483,RAM,2500 Laramie,Gasoline,6-Speed A/T,At least 1 accident or damage reported,46500.0,23770.45361111111,22729.54638888889
+2023,4348,BMW,X5 M Base,Gasoline,8-Speed Automatic,None reported,105900.0,85521.59249999998,20378.407500000016
+2005,28500,Porsche,911 Carrera C2S,Gasoline,6-Speed M/T,None reported,63500.0,47647.4511111111,15852.548888888901
+2019,45900,Audi,A7 3.0T Premium,Hybrid,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,41500.0,42935.97083333334,1435.9708333333401
+2013,104994,Kia,Optima Hybrid EX,Hybrid,6-Speed A/T,None reported,9000.0,11640.359166666665,2640.3591666666653
+2020,27100,Audi,A7 55 Premium,Hybrid,A/T,None reported,50000.0,46216.35222222222,3783.6477777777836
+2015,60100,BMW,435 Gran Coupe i,Gasoline,8-Speed A/T,None reported,24995.0,25019.989722222224,24.989722222224373
+2020,13935,Honda,Civic EX,Gasoline,CVT Transmission,None reported,26000.0,40154.80138888889,14154.801388888889
+2018,23399,Jeep,Wrangler Sport,Gasoline,8-Speed Automatic,None reported,28999.0,39407.85,10408.849999999999
+2021,42653,Honda,Pilot Elite,Gasoline,9-Speed Automatic,None reported,38998.0,39839.234722222216,841.2347222222161
+2009,88000,Nissan,GT-R Premium,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,57000.0,42937.44027777778,14062.55972222222
+2020,25520,BMW,M8 Base,Gasoline,8-Speed Automatic,None reported,84900.0,53971.802777777775,30928.197222222225
+2008,73000,Toyota,Camry Solara SLE,Gasoline,5-Speed A/T,At least 1 accident or damage reported,11500.0,20090.034722222215,8590.034722222215
+2005,95170,Porsche,Boxster S,Gasoline,6-Speed M/T,None reported,24900.0,47539.59333333334,22639.593333333338
+2005,32000,Maserati,Quattroporte Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,2954083.0,28984.938888888886,2925098.061111111
+2020,15903,Jaguar,F-TYPE,Gasoline,Automatic,None reported,47998.0,44165.87666666668,3832.123333333322
+2022,25250,Tesla,Model Y Performance,,1-Speed A/T,None reported,47800.0,62251.50031746032,14451.500317460319
+2016,63398,Audi,A6 2.0T Premium Plus,Gasoline,A/T,At least 1 accident or damage reported,19500.0,27542.641111111112,8042.641111111112
+2017,42596,Porsche,Panamera 4S,Gasoline,Transmission w/Dual Shift Mode,None reported,78000.0,61185.83666666667,16814.16333333333
+2021,23436,Lexus,RC 350 F Sport,Gasoline,6-Speed A/T,None reported,41927.0,47242.88833333332,5315.8883333333215
+2020,41000,RAM,2500 Tradesman,Gasoline,8-Speed A/T,,45515.0,43121.11428571428,2393.885714285723
+2006,80000,Porsche,911 Carrera 4S,Gasoline,6-Speed M/T,None reported,43000.0,40322.87999999999,2677.12000000001
+2014,117000,Nissan,Maxima SV,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,10900.0,14739.2,3839.2000000000007
+2021,16146,Bentley,Continental GT W12,Gasoline,Automatic,None reported,239991.0,181992.99569444446,57998.00430555554
+2013,73000,Volvo,C30 T5 Premier Plus,Gasoline,A/T,None reported,13900.0,18742.54861111111,4842.5486111111095
+2010,113500,Lexus,ES 350 Base,Gasoline,A/T,At least 1 accident or damage reported,11000.0,14332.250000000002,3332.250000000002
+2023,324,Land,Rover Range Rover Autobiography,Gasoline,Automatic,None reported,199998.0,181337.44555555558,18660.554444444424
+2009,87130,Nissan,Armada LE,Gasoline,A/T,None reported,20000.0,13410.558796296296,6589.441203703704
+2017,46100,Mercedes-Benz,GLS 450 Base 4MATIC,Gasoline,9-Speed A/T,At least 1 accident or damage reported,33000.0,38636.3536111111,5636.3536111111025
+2020,4880,BMW,X5 xDrive40i,Gasoline,Automatic,None reported,57998.0,76957.0399074074,18959.039907407394
+2017,80000,Nissan,Titan XD SV,Gasoline,7-Speed A/T,None reported,23800.0,31044.959722222222,7244.959722222222
+2022,15544,MINI,Convertible Cooper,Gasoline,A/T,,28000.0,41662.32407407408,13662.32407407408
+2023,5500,Kia,Telluride LX,Gasoline,8-Speed A/T,None reported,40000.0,51514.83472222223,11514.83472222223
+2020,21165,RAM,1500 Laramie,Gasoline,8-Speed Automatic,None reported,46105.0,42657.0576388889,3447.942361111098
+2011,84900,INFINITI,FX50 Base,Gasoline,7-Speed A/T,,22450.0,17043.6046031746,5406.395396825399
+2017,98600,BMW,340 i,Gasoline,8-Speed A/T,None reported,26500.0,24952.229166666668,1547.7708333333321
+2005,138450,Dodge,Ram 1500 SRT-10 Quad Cab,Gasoline,4-Speed A/T,At least 1 accident or damage reported,19000.0,14908.877777777778,4091.1222222222223
+2017,98888,Chevrolet,Suburban LT,Gasoline,A/T,At least 1 accident or damage reported,29000.0,28778.91916666667,221.0808333333298
+2018,27214,BMW,X6 xDrive35i,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,40950.0,48211.38249999999,7261.382499999992
+2017,1389,Dodge,Viper GTC,Gasoline,M/T,None reported,489995.0,104874.06666666668,385120.93333333335
+2016,21000,Rolls-Royce,Wraith Base,Gasoline,A/T,,217000.0,337939.1888888889,120939.18888888892
+2012,66500,Land,Rover Range Rover HSE,Gasoline,A/T,None reported,19950.0,23292.770833333336,3342.7708333333358
+2016,67499,Jeep,Wrangler Unlimited Sport,Gasoline,6-Speed M/T,None reported,27500.0,28937.955555555553,1437.9555555555526
+2011,12300,Chevrolet,Corvette Grand Sport,Gasoline,6-Speed A/T,None reported,45000.0,40510.33353174603,4489.66646825397
+2006,135000,Toyota,4Runner SR5,Gasoline,A/T,None reported,16900.0,11771.203989898988,5128.796010101012
+2021,44373,Chevrolet,Traverse RS,Gasoline,9-Speed A/T,None reported,36000.0,38006.837499999994,2006.8374999999942
+2017,45000,Jeep,Compass High Altitude,Gasoline,A/T,At least 1 accident or damage reported,16500.0,29431.885833333337,12931.885833333337
+2020,35035,BMW,i3 120Ah w/Range Extender,Hybrid,Automatic,None reported,24998.0,59431.38841269842,34433.38841269842
+2009,167300,Honda,Accord EX-L,Gasoline,5-Speed A/T,None reported,6250.0,9161.544722222221,2911.544722222221
+2022,18500,Hyundai,IONIQ 5 SE,,A/T,None reported,42000.0,27598.237500000007,14401.762499999993
+2014,161894,INFINITI,QX80 Base,Gasoline,7-Speed A/T,None reported,18900.0,14322.323611111111,4577.676388888889
+2019,90067,Ford,Explorer sport,Gasoline,6-Speed Automatic,None reported,28590.0,30156.936111111114,1566.9361111111139
+2022,12940,RAM,1500 Laramie,Gasoline,8-Speed Automatic,At least 1 accident or damage reported,46999.0,43214.00734126984,3784.9926587301597
+2022,6640,Chevrolet,Camaro 1SS,Gasoline,A/T,None reported,51999.0,72186.1813888889,20187.1813888889
+2011,171000,Kia,Sorento SX,Gasoline,A/T,None reported,5999.0,11637.727777777774,5638.7277777777745
+2015,149130,RAM,2500 SLT,Diesel,6-Speed A/T,At least 1 accident or damage reported,35000.0,33871.4875,1128.512499999997
+2012,31130,Mercedes-Benz,E-Class E 350,Gasoline,7-Speed A/T,None reported,23500.0,32846.498333333344,9346.498333333344
+2016,40350,Porsche,Boxster GTS,Gasoline,7-Speed A/T,None reported,67995.0,58796.88611111112,9198.113888888882
+2022,13275,Jeep,Grand Cherokee L Limited,Gasoline,8-Speed Automatic,None reported,42599.0,45429.34027777778,2830.340277777781
+2022,2071,Lexus,LC 500 Base,Gasoline,Automatic,None reported,99950.0,56554.82182539683,43395.17817460317
+2016,68000,Porsche,Panamera 4 Edition,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,32950.0,44257.52583333333,11307.525833333333
+2020,23131,Honda,Civic Sport,Gasoline,Automatic CVT,At least 1 accident or damage reported,23739.0,29560.081944444442,5821.081944444442
+2022,28927,Audi,SQ7 4.0T,Gasoline,Automatic,None reported,74900.0,51022.184722222206,23877.815277777794
+2011,35322,Audi,R8 4.2 quattro Spyder,Gasoline,6-Speed Manual,None reported,94900.0,32321.600555555553,62578.39944444445
+2019,58600,Volvo,XC60 T6 Inscription,Gasoline,A/T,At least 1 accident or damage reported,29000.0,28057.861944444438,942.1380555555625
+2019,121521,Buick,Enclave Avenir,Gasoline,9-Speed Automatic,None reported,26772.0,23110.66499999999,3661.33500000001
+2023,9281,Ford,Expedition Limited,Gasoline,A/T,None reported,85000.0,60552.98527777778,24447.014722222222
+2022,9325,Audi,Q3 45 S line Premium,Gasoline,8-Speed Automatic,None reported,33610.0,67644.13194444445,34034.13194444445
+2021,19291,Lincoln,Nautilus Reserve,Gasoline,8-Speed Automatic,None reported,44340.0,42096.370833333334,2243.6291666666657
+2012,12100,Maserati,GranTurismo Base,Gasoline,Transmission w/Dual Shift Mode,None reported,37900.0,53751.60224358975,15851.602243589747
+2022,12700,Subaru,Ascent Limited 7-Passenger,Gasoline,CVT Transmission,None reported,38500.0,38840.61277777778,340.61277777778014
+2022,14048,Toyota,Camry Hybrid LE,Hybrid,Automatic CVT,None reported,29999.0,36201.15472222222,6202.154722222222
+2024,1500,BMW,840 i xDrive,Gasoline,A/T,None reported,90000.0,84843.77083333333,5156.2291666666715
+2019,46000,Toyota,Highlander Hybrid Limited Platinum,Hybrid,CVT Transmission,None reported,40000.0,41129.41222222223,1129.4122222222286
+2013,69750,BMW,X5 xDrive35i,Gasoline,8-Speed A/T,At least 1 accident or damage reported,15999.0,22539.177129629636,6540.177129629636
+2004,60260,Ford,F-150 Heritage XL SuperCab Flareside,Gasoline,4-Speed A/T,At least 1 accident or damage reported,30500.0,20584.645436507937,9915.354563492063
+2003,116157,Jeep,Wrangler X,Gasoline,4-Speed A/T,None reported,14250.0,8922.447222222225,5327.552777777775
+2020,30426,GMC,Acadia SLE,Gasoline,9-Speed Automatic,,29645.0,29339.60833333333,305.39166666667006
+1999,48054,Ford,F-150 XLT SuperCab,Gasoline,A/T,None reported,9500.0,14487.758333333335,4987.758333333335
+2021,93400,Ford,F-250 King Ranch,Diesel,10-Speed A/T,,69995.0,56687.50111111111,13307.498888888891
+2016,100795,GMC,Acadia SLE-2,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,12995.0,27083.29388888889,14088.29388888889
+2019,75897,Land,Rover Range Rover Velar R-Dynamic SE,Gasoline,Automatic,None reported,35998.0,43786.02285714287,7788.022857142867
+2014,99499,Volkswagen,Jetta GLI,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,15000.0,29651.72361111111,14651.723611111109
+2020,16754,Land,Rover Range Rover SV Autobiography Dynamic SWB,Gasoline,8-Speed A/T,None reported,112000.0,64984.720277777786,47015.279722222214
+2005,131000,Mercedes-Benz,E-Class E55 AMG,Gasoline,5-Speed A/T,None reported,16500.0,12417.340873015872,4082.6591269841283
+2021,30022,GMC,Yukon Denali,Gasoline,A/T,At least 1 accident or damage reported,74500.0,41660.52873015872,32839.47126984128
+2011,105000,BMW,M3 Base,Gasoline,6-Speed M/T,At least 1 accident or damage reported,21900.0,29025.607539682536,7125.607539682536
+2020,74026,Kia,Telluride S,Gasoline,8-Speed Automatic,None reported,32913.0,28126.737301587305,4786.262698412695
+2023,2118,Acura,TLX Tech,Gasoline,Automatic,None reported,41998.0,49891.096388888895,7893.096388888895
+2018,31000,Jeep,Compass Trailhawk,Gasoline,9-Speed A/T,None reported,22000.0,41256.54027777777,19256.54027777777
+2012,36568,Mazda,MX-5 Miata Grand Touring,Gasoline,6-Speed M/T,At least 1 accident or damage reported,20199.0,19902.081944444442,296.91805555555766
+2011,223824,Ford,Fusion Hybrid Base,Hybrid,A/T,At least 1 accident or damage reported,4500.0,9304.931944444448,4804.931944444448
+2014,83112,Mercedes-Benz,E-Class E 350 4MATIC,Gasoline,7-Speed A/T,None reported,15500.0,19535.233015873015,4035.2330158730147
+2013,125900,Land,Rover LR4 HSE,Gasoline,A/T,None reported,21000.0,12328.285912698413,8671.714087301587
+2023,9400,Kia,Niro Plug-In Hybrid EX,Plug-In Hybrid,A/T,None reported,31500.0,43287.715277777774,11787.715277777774
+2005,96000,Cadillac,STS V6,Gasoline,A/T,At least 1 accident or damage reported,4999.0,13281.817658730155,8282.817658730155
+2022,9408,Volvo,XC90 Recharge Plug-In Hybrid T8 Inscription 7 Passenger,Hybrid,8-Speed Automatic,None reported,61999.0,50296.271666666646,11702.728333333354
+2015,84000,Mercedes-Benz,GL-Class GL 450 4MATIC,Gasoline,7-Speed A/T,None reported,20399.0,33287.13194444445,12888.131944444453
+2020,22001,Bentley,Bentayga Speed,Gasoline,8-Speed Automatic,None reported,173995.0,173334.20623015874,660.793769841257
+2021,67686,Kia,Rio S,Gasoline,A/T,None reported,15700.0,38044.915277777785,22344.915277777785
+2021,568,Ford,Shelby GT500 Base,Gasoline,7-Speed A/T,None reported,90788.0,58455.843670634924,32332.156329365076
+2004,144770,Jeep,Liberty Renegade,Gasoline,4-Speed A/T,At least 1 accident or damage reported,6500.0,15081.925000000001,8581.925000000001
+2015,145000,GMC,Yukon XL 1500 SLT,Gasoline,6-Speed A/T,None reported,24950.0,20011.56944444444,4938.430555555558
+2021,7751,Dodge,Charger R/T,Gasoline,8-Speed A/T,None reported,41950.0,74177.13392857142,32227.13392857142
+2003,61491,Mitsubishi,Lancer Evolution Base,Gasoline,5-Speed M/T,At least 1 accident or damage reported,28000.0,23991.07361111111,4008.926388888889
+2015,21100,Aston,Martin Vantage GT Base,Gasoline,6-Speed M/T,None reported,80000.0,62103.766111111116,17896.233888888884
+2011,103400,Nissan,Frontier SL,Gasoline,5-Speed A/T,At least 1 accident or damage reported,17000.0,18738.805555555555,1738.8055555555547
+2018,95000,Ford,Transit-350 XL,E85 Flex Fuel,A/T,None reported,43000.0,26439.396111111106,16560.603888888894
+2016,99000,Jeep,Compass Sport,Gasoline,6-Speed A/T,At least 1 accident or damage reported,5000.0,16732.78972222222,11732.78972222222
+2011,6330,Bugatti,Veyron 16.4 Grand Sport,Gasoline,7-Speed Automatic with Auto-Shift,None reported,1950995.0,132183.2722222222,1818811.7277777777
+2018,49000,Mercedes-Benz,AMG GLE 43 Coupe 4MATIC,Gasoline,9-Speed A/T,At least 1 accident or damage reported,42995.0,37439.71805555555,5555.281944444447
+2018,16002,Jaguar,F-TYPE R,Gasoline,8-Speed A/T,None reported,74900.0,39575.31611111111,35324.68388888889
+2015,159500,Cadillac,Escalade ESV Luxury,Gasoline,6-Speed A/T,At least 1 accident or damage reported,18800.0,15729.906666666668,3070.0933333333323
+2013,61074,Dodge,Challenger SXT,Gasoline,A/T,None reported,16800.0,22313.418055555554,5513.418055555554
+2017,60930,Subaru,WRX Base,Gasoline,6-Speed M/T,None reported,23750.0,25182.745833333323,1432.7458333333234
+2018,48000,BMW,X5 xDrive35i,Gasoline,8-Speed A/T,None reported,32000.0,35753.915277777785,3753.9152777777854
+2014,21800,Audi,R8 5.2,Gasoline,Transmission w/Dual Shift Mode,None reported,117000.0,46939.51515151515,70060.48484848485
+1998,7666,Chevrolet,Corvette Base,Gasoline,4-Speed A/T,None reported,39500.0,44162.13075396825,4662.130753968253
+2020,21487,Alfa,Romeo Stelvio Ti Sport,Gasoline,8-Speed Automatic,None reported,35345.0,36083.41051587301,738.410515873009
+2023,3752,Jeep,Grand Wagoneer Base,Gasoline,8-Speed Automatic,None reported,84620.0,54834.525,29785.475
+2020,24114,Cadillac,XT6 Sport AWD,Gasoline,9-Speed Automatic,At least 1 accident or damage reported,49427.0,48842.95277777778,584.0472222222234
+2020,22295,Nissan,Altima 2.5 SV,Gasoline,Automatic CVT,None reported,23599.0,30076.624444444442,6477.624444444442
+2018,15175,Mazda,Mazda3 Grand Touring,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,19212.0,35797.76646825397,16585.76646825397
+2018,25000,Audi,SQ5 3.0T Prestige,Gasoline,8-Speed A/T,None reported,50000.0,45299.02444444444,4700.97555555556
+2016,116500,Cadillac,Escalade ESV Luxury,Gasoline,8-Speed A/T,At least 1 accident or damage reported,30500.0,22011.863333333335,8488.136666666665
+2022,16400,Ford,Maverick XLT,Hybrid,CVT Transmission,None reported,34000.0,39044.15555555556,5044.155555555561
+2011,138050,Mercedes-Benz,GL-Class GL 450,Gasoline,A/T,None reported,16500.0,10781.600694444445,5718.399305555555
+2016,80500,Honda,Pilot EX-L,Gasoline,6-Speed A/T,None reported,23000.0,23980.55083333334,980.5508333333382
+1994,178416,Toyota,Land Cruiser Base,–,A/T,None reported,9000.0,11907.208333333334,2907.208333333334
+2013,40000,Acura,TL Technology,Gasoline,6-Speed A/T,None reported,24000.0,32689.9275,8689.927500000002
+2018,46000,Tesla,Model S P100D,,A/T,None reported,59500.0,46220.62930555556,13279.370694444442
+2019,44741,Lincoln,Navigator Reserve,Gasoline,10-Speed A/T,None reported,52999.0,49886.58805555556,3112.411944444437
+2008,64500,Ford,Mustang GT,Gasoline,5-Speed M/T,At least 1 accident or damage reported,16000.0,24028.822222222225,8028.822222222225
+2021,12771,Mercedes-Benz,GLC 300 GLC 300,Gasoline,Automatic,None reported,42598.0,49957.544642857145,7359.544642857145
+2021,36544,Buick,Envision Essence,Gasoline,9-Speed Automatic,None reported,33290.0,36634.784722222226,3344.7847222222263
+2014,146700,Toyota,4Runner Limited,Gasoline,5-Speed A/T,At least 1 accident or damage reported,24999.0,16127.197222222225,8871.802777777775
+2016,71750,Lexus,RX 350 Base,Gasoline,8-Speed A/T,None reported,28000.0,30712.76111111111,2712.761111111111
+2022,7523,Genesis,GV80 2.5T,Gasoline,8-Speed Automatic,None reported,54543.0,44193.976388888885,10349.023611111115
+2018,19600,BMW,M4 Base,Gasoline,7-Speed A/T,At least 1 accident or damage reported,62000.0,60527.98611111112,1472.0138888888832
+2020,33000,Ford,F-150 Raptor,Gasoline,A/T,None reported,62999.0,31809.386626984127,31189.613373015873
+2010,64800,Porsche,Boxster Base,Gasoline,6-Speed M/T,At least 1 accident or damage reported,20900.0,39608.25555555557,18708.255555555566
+2010,121250,Lexus,IS 250 Base,Gasoline,6-Speed A/T,At least 1 accident or damage reported,13250.0,10945.605833333331,2304.3941666666688
+2016,122971,Chevrolet,Cruze LT Automatic,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,12999.0,23705.37777777778,10706.37777777778
+2022,33000,BMW,X2 xDrive28i,Gasoline,Transmission w/Dual Shift Mode,None reported,29999.0,53198.93472222222,23199.93472222222
+2021,59528,Chevrolet,Suburban High Country,Gasoline,10-Speed Automatic,None reported,68995.0,51691.43611111111,17303.563888888893
+2018,48210,Volkswagen,Atlas 3.6L SE w/Technology,Gasoline,Transmission w/Dual Shift Mode,None reported,24999.0,38284.236507936504,13285.236507936504
+2016,83400,Lexus,NX 200t Base,Gasoline,A/T,At least 1 accident or damage reported,22495.0,24181.034722222226,1686.0347222222263
+2020,16000,Land,Rover Range Rover HSE SWB,Hybrid,A/T,None reported,75500.0,72443.69166666667,3056.3083333333343
+2012,129567,Audi,A4 2.0T Premium,Gasoline,A/T,None reported,7000.0,11626.45146825397,4626.45146825397
+2010,87500,Ford,Mustang GT,Gasoline,A/T,At least 1 accident or damage reported,14900.0,16275.548611111113,1375.5486111111131
+2021,2165,Aston,Martin DBS Superleggera,Gasoline,8-Speed Automatic,None reported,279950.0,58226.05972222223,221723.9402777778
+2011,66000,Porsche,Cayman Base,Gasoline,A/T,,28000.0,37386.07083333333,9386.070833333331
+2019,47850,Mercedes-Benz,G-Class G 550 4MATIC,Gasoline,A/T,At least 1 accident or damage reported,127899.0,54384.765178571426,73514.23482142857
+2022,3300,INFINITI,Q60 3.0t Red Sport 400,Gasoline,Transmission w/Dual Shift Mode,None reported,54000.0,67283.2837962963,13283.283796296295
+1998,136500,Jeep,Wrangler Sahara,Gasoline,5-Speed M/T,None reported,6999.0,12992.622222222222,5993.622222222222
+2019,25462,Chevrolet,Colorado Z71,Gasoline,Automatic,None reported,36139.0,41053.14805555556,4914.148055555561
+2019,17175,Lamborghini,Huracan LP580-2S,Gasoline,7-Speed Automatic with Auto-Shift,None reported,234900.0,224938.9667592593,9961.033240740711
+2023,2823,Ford,F-150 XLT,Gasoline,Automatic,None reported,58504.0,51413.99728174604,7090.002718253963
+2007,97724,Dodge,Ram 2500 SLT Mega Cab,Diesel,A/T,None reported,19998.0,21235.643055555567,1237.6430555555671
+2001,91812,Pontiac,Firebird Trans Am,Gasoline,A/T,None reported,12850.0,9191.214285714286,3658.7857142857138
+2018,36187,Tesla,Model 3 Long Range,,1-Speed A/T,None reported,28895.0,41298.06611111111,12403.066111111111
+2017,45000,RAM,1500 SLT,Gasoline,A/T,None reported,29999.0,35934.78379629629,5935.783796296288
+2010,32652,GMC,Terrain SLT,Gasoline,6-Speed A/T,None reported,6500.0,33896.64027777778,27396.640277777777
+2019,7300,Audi,A4 2.0T Titanium Premium,Gasoline,7-Speed A/T,None reported,27900.0,57707.84638888888,29807.84638888888
+2019,65212,GMC,Yukon XL SLT,Gasoline,Automatic,None reported,42995.0,33486.66694444444,9508.333055555559
+2006,51000,Maserati,Quattroporte Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,18000.0,19125.696825396826,1125.6968253968262
+2019,41906,BMW,750 i xDrive,Gasoline,8-Speed A/T,At least 1 accident or damage reported,45999.0,39866.64634920634,6132.353650793659
+2023,13000,Kia,Sportage LX,Gasoline,A/T,None reported,31900.0,38218.19585978835,6318.1958597883495
+2022,6700,Chevrolet,Camaro LT1,Gasoline,10-Speed A/T,None reported,39500.0,66945.23416666666,27445.23416666666
+2008,189500,Mitsubishi,Eclipse GS,Gasoline,5-Speed M/T,None reported,6000.0,17308.791666666668,11308.791666666668
+2022,8583,Mercedes-Benz,C-Class C 300 4MATIC,Gasoline,9-Speed Automatic,None reported,42999.0,178782.65496031748,135783.65496031748
+2008,58000,Porsche,Boxster RS 60 Spyder,Gasoline,6-Speed M/T,None reported,41500.0,48831.398611111115,7331.398611111115
+2007,138000,Mercedes-Benz,CLK-Class 550,Gasoline,7-Speed A/T,At least 1 accident or damage reported,10000.0,20872.916666666668,10872.916666666668
+2015,73000,Audi,A7 3.0T Prestige,Diesel,8-Speed A/T,None reported,34000.0,39904.053611111114,5904.053611111114
+2021,6400,Toyota,Supra A91 Edition,Gasoline,Transmission w/Dual Shift Mode,None reported,68000.0,55683.75777777778,12316.242222222223
+2014,39886,BMW,640 Gran Coupe i,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,26000.0,31251.129166666662,5251.129166666662
+2023,5800,Subaru,BRZ Premium,Gasoline,6-Speed M/T,None reported,29990.0,41111.18583333332,11121.185833333322
+2012,167506,Honda,Civic EX,Gasoline,A/T,None reported,6500.0,9598.497857142856,3098.4978571428564
+2018,35850,Audi,A5 2.0T Prestige,Gasoline,7-Speed A/T,None reported,33000.0,38185.52916666667,5185.529166666667
+2023,197,Tesla,Model X Base,,A/T,None reported,85000.0,73844.33217592593,11155.667824074073
+2023,13232,Ford,Mustang Mach-E Premium,,1-Speed A/T,None reported,45000.0,46564.53944444445,1564.5394444444464
+2003,87500,Chevrolet,SSR Base,Gasoline,A/T,None reported,16999.0,14408.889166666668,2590.1108333333323
+2020,24651,Lexus,GS 350 F Sport,Gasoline,6-Speed Automatic,None reported,45950.0,42043.62277777777,3906.3772222222324
+2013,113395,Cadillac,Escalade Premium,E85 Flex Fuel,6-Speed A/T,At least 1 accident or damage reported,18800.0,16775.983333333334,2024.0166666666664
+2016,41680,MINI,Hardtop Cooper S,Gasoline,6-Speed A/T,None reported,17495.0,27170.782222222228,9675.782222222228
+2011,36000,Toyota,Tacoma Base,Gasoline,5-Speed M/T,None reported,20000.0,24978.76277777778,4978.762777777782
+2020,40000,Jeep,Gladiator Overland,Gasoline,Transmission w/Dual Shift Mode,None reported,45000.0,45956.73694444445,956.7369444444485
+2014,76850,Mercedes-Benz,SL-Class SL 550,Gasoline,7-Speed A/T,At least 1 accident or damage reported,32999.0,25819.742976190475,7179.257023809525
+2019,36700,Porsche,Macan S,Gasoline,7-Speed A/T,At least 1 accident or damage reported,48990.0,56116.056944444455,7126.056944444455
+2003,124756,Toyota,Corolla LE,Gasoline,M/T,At least 1 accident or damage reported,4995.0,8019.322222222223,3024.322222222223
+2019,18526,RAM,2500 Laramie,Diesel,6-Speed Automatic,None reported,67999.0,56670.8913888889,11328.1086111111
+2018,44486,Mercedes-Benz,GLC 300 Base 4MATIC,Gasoline,9-Speed Automatic,None reported,25625.0,42517.513571428564,16892.513571428564
+2017,20561,Porsche,911 Carrera S,Gasoline,7-Speed M/T,None reported,105000.0,103598.40833333335,1401.5916666666453
+2019,83700,Tesla,Model 3 Standard Range Plus,,A/T,At least 1 accident or damage reported,26000.0,30510.920833333334,4510.920833333334
+2021,46897,Tesla,Model X Long Range Plus,,A/T,None reported,69000.0,49327.90083333334,19672.09916666666
+2007,156111,Honda,Fit Sport,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,5200.0,19997.120833333338,14797.120833333338
+2023,4700,Acura,TLX Type S w/Performance Tire,Gasoline,10-Speed A/T,None reported,52000.0,65303.110416666656,13303.110416666656
+2005,153000,Audi,allroad 2.7T,Gasoline,M/T,At least 1 accident or damage reported,6500.0,15255.700000000003,8755.700000000003
+2018,104700,Land,Rover Range Rover Sport 3.0L Supercharged HSE,Gasoline,Automatic,At least 1 accident or damage reported,30775.0,34329.58341269841,3554.583412698412
+2022,3077,Tesla,Model 3 Long Range,,Automatic,None reported,44998.0,47935.18138888889,2937.1813888888864
+2021,11250,GMC,Sierra 1500 SLT,Gasoline,A/T,None reported,70250.0,46160.03962962963,24089.96037037037
+2022,28377,Toyota,4Runner SR5,Gasoline,5-Speed Automatic,None reported,36999.0,45036.46250000001,8037.462500000009
+2018,36500,Audi,A3 2.0T Premium,Gasoline,6-Speed A/T,At least 1 accident or damage reported,25500.0,28624.252777777783,3124.252777777783
+2020,28570,Porsche,Macan S,Gasoline,Automatic,None reported,55998.0,70752.01111111113,14754.011111111133
+2019,59678,Ford,F-150 XL,Gasoline,Automatic,None reported,33700.0,34669.76194444445,969.7619444444499
+2015,157000,Jeep,Grand Cherokee Limited,E85 Flex Fuel,A/T,None reported,17000.0,14507.156388888889,2492.8436111111114
+2022,18428,Jeep,Grand Wagoneer Series III,Gasoline,Automatic,None reported,83998.0,47675.82222222223,36322.17777777777
+2008,94155,Cadillac,DTS Luxury II,Gasoline,4-Speed A/T,None reported,10500.0,16141.372222222222,5641.372222222222
+2005,170000,Chevrolet,Tahoe LS,Gasoline,4-Speed A/T,At least 1 accident or damage reported,9000.0,17970.986111111113,8970.986111111113
+2020,23823,Audi,S4 3.0T Premium Plus,Gasoline,8-Speed Automatic,None reported,49995.0,46228.444722222215,3766.555277777785
+2014,53500,Mercedes-Benz,E-Class E 350,Gasoline,A/T,None reported,24500.0,23205.099722222225,1294.900277777775
+2003,14900,Aston,Martin DB7 Vantage Volante,Gasoline,6-Speed M/T,,32850.0,57592.28055555557,24742.280555555568
+2023,250,Rivian,R1S Adventure Package,,1-Speed A/T,,97500.0,92268.68055555556,5231.319444444438
+2022,2116,Porsche,Taycan,,Automatic,None reported,90998.0,164331.0953174603,73333.0953174603
+2012,120000,INFINITI,G37 x,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,14500.0,12816.3875,1683.6124999999993
+2017,53500,Mercedes-Benz,AMG C 43 Base,Gasoline,9-Speed A/T,At least 1 accident or damage reported,33999.0,33566.27166666666,432.72833333333983
+2022,5020,Toyota,Tacoma SR,Gasoline,A/T,None reported,36500.0,51591.14333333332,15091.143333333319
+2021,44457,Acura,RDX PMC Edition,Gasoline,2,None reported,40598.0,43477.66861111111,2879.668611111112
+2023,2100,Land,Rover Range Rover P530 SE LWB 7 Seat,Gasoline,8-Speed A/T,None reported,172000.0,156587.43722222224,15412.562777777755
+2022,13000,BMW,X6 xDrive40i,Hybrid,Transmission w/Dual Shift Mode,None reported,69000.0,67369.8236111111,1630.1763888888963
+2020,3921,Mercedes-Benz,Metris Base,Gasoline,7-Speed Automatic,None reported,175000.0,188141.31166666665,13141.311666666646
+2018,36632,Land,Rover Range Rover 5.0L Supercharged Autobiography LWB,Gasoline,8-Speed A/T,,72567.0,52626.64055555555,19940.359444444453
+2016,88600,Mercedes-Benz,CLA-Class CLA 250,Gasoline,A/T,At least 1 accident or damage reported,16800.0,20974.44722222223,4174.447222222228
+2001,81000,BMW,M3 Base,Gasoline,6-Speed M/T,None reported,39000.0,24015.279444444448,14984.720555555552
+2018,7200,BMW,M4 Base,Gasoline,7-Speed A/T,None reported,64000.0,64169.39601851851,169.3960185185133
+2010,65000,Hyundai,Genesis Coupe 2.0T,Gasoline,A/T,,8900.0,16173.083333333334,7273.083333333334
+2020,29136,Porsche,Macan S,Gasoline,Automatic,None reported,58598.0,71155.68888888891,12557.688888888908
+2007,24985,Toyota,Tacoma Double Cab,Gasoline,5-Speed A/T,,33580.0,21266.383333333335,12313.616666666665
+2016,73549,Honda,CR-V EX-L,Gasoline,Automatic CVT,At least 1 accident or damage reported,20848.0,26028.387499999997,5180.387499999997
+2020,30500,Land,Rover Range Rover Velar P250 S R-Dynamic,Gasoline,A/T,None reported,44000.0,66993.99944444445,22993.999444444446
+2006,192000,Lexus,LS 430 Base,Gasoline,6-Speed A/T,At least 1 accident or damage reported,7390.0,9148.408333333333,1758.4083333333328
+2023,952,Toyota,GR Corolla Circuit Edition,Gasoline,6-Speed M/T,None reported,49950.0,54497.04277777779,4547.042777777788
+2020,82146,Ford,Explorer Limited,Gasoline,10-Speed Automatic,None reported,30825.0,40889.107500000006,10064.107500000006
+2022,2010,BMW,M240 i xDrive,Gasoline,A/T,None reported,55000.0,82585.10277777778,27585.102777777778
+2020,67516,Ford,F-150 XLT,Gasoline,Automatic,None reported,36994.0,41922.74166666666,4928.741666666661
+2008,170000,Toyota,Corolla CE,Gasoline,A/T,None reported,5199.0,13279.522222222218,8080.522222222218
+2023,28500,GMC,Yukon XL SLT,Gasoline,A/T,None reported,67800.0,50594.90384920635,17205.09615079365
+2017,52000,Mazda,MX-5 Miata RF Grand Touring,Gasoline,6-Speed M/T,At least 1 accident or damage reported,20500.0,30615.431666666664,10115.431666666664
+2021,35048,Toyota,4Runner TRD Pro,Gasoline,5-Speed Automatic,None reported,52590.0,43995.88111111111,8594.118888888886
+2020,22138,Jeep,Wrangler Sahara,Gasoline,Automatic,None reported,38598.0,37792.3025,805.697500000002
+2002,118600,Lincoln,Town Car Signature,Gasoline,A/T,At least 1 accident or damage reported,5230.0,6954.218425925926,1724.2184259259257
+2000,132200,BMW,M5 Base,Gasoline,6-Speed M/T,None reported,26900.0,17815.45722222222,9084.54277777778
+2020,32744,Subaru,Forester Base,Gasoline,CVT Transmission,None reported,24000.0,37602.23055555556,13602.230555555558
+2009,111000,Chrysler,Town & Country Touring,Gasoline,A/T,None reported,7900.0,7891.422222222224,8.577777777775736
+2022,6875,Lexus,LC 500 Base,Gasoline,A/T,None reported,89000.0,52832.391111111116,36167.608888888884
+2005,110900,Hummer,H2 Base,Gasoline,A/T,None reported,19500.0,14350.507936507935,5149.492063492065
+2005,153460,Mercedes-Benz,E-Class E500,Gasoline,A/T,At least 1 accident or damage reported,5800.0,20679.35138888889,14879.351388888888
+2007,37100,INFINITI,G35 Sport,Gasoline,6-Speed M/T,None reported,16900.0,21903.071666666663,5003.071666666663
+2022,14361,Ford,Explorer ST,Gasoline,10-Speed A/T,None reported,51500.0,51584.512777777774,84.51277777777432
+2016,96541,Nissan,Sentra SR,Gasoline,Automatic,None reported,13998.0,28527.39583333333,14529.395833333328
+2014,49899,Mercedes-Benz,G-Class G 63 AMG,Gasoline,A/T,None reported,72999.0,24279.120833333338,48719.879166666666
+2019,59271,Land,Rover Range Rover 3.0L V6 Supercharged HSE,Gasoline,A/T,None reported,54995.0,43341.90988095239,11653.090119047607
+2018,39300,BMW,440 Gran Coupe i,Gasoline,8-Speed A/T,At least 1 accident or damage reported,31750.0,47559.54722222222,15809.547222222223
+2022,10000,Subaru,Crosstrek Premium,Gasoline,CVT Transmission,None reported,28000.0,37092.04305555556,9092.043055555558
+2013,72000,Hyundai,Equus Signature,Gasoline,8-Speed A/T,None reported,17500.0,20120.496666666666,2620.496666666666
+2004,74030,Audi,S4 4.2 quattro,Gasoline,6-Speed M/T,None reported,16000.0,23105.986944444445,7105.986944444445
+2012,129355,Toyota,Yaris L,Gasoline,4-Speed A/T,At least 1 accident or damage reported,7950.0,17723.35277777778,9773.352777777782
+2022,8307,BMW,X5 M Base,Gasoline,8-Speed Automatic,None reported,98900.0,76331.75111111111,22568.24888888889
+2006,46508,BMW,Z4 3.0i Roadster,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,11500.0,25322.45277777778,13822.45277777778
+2021,24500,Bentley,Bentayga V8,Gasoline,8-Speed A/T,None reported,165000.0,162723.33484126983,2276.665158730175
+2007,98528,Toyota,Camry XLE,Gasoline,5-Speed A/T,At least 1 accident or damage reported,7450.0,17091.777777777777,9641.777777777777
+2018,68425,Acura,RDX Base,Gasoline,6-Speed A/T,At least 1 accident or damage reported,23500.0,33866.138888888876,10366.138888888876
+2016,85253,Ford,Expedition Limited,Gasoline,A/T,None reported,19995.0,19665.45,329.5499999999993
+2019,28211,Audi,A3 2.0T Premium,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,27500.0,40652.01083333334,13152.010833333341
+2008,135000,BMW,535 i,Gasoline,A/T,None reported,5699.0,13746.847500000002,8047.847500000002
+2020,19319,Mazda,CX-30 Base,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,24899.0,31213.606646825396,6314.606646825396
+2016,142666,Audi,A8 L 4.0T,Gasoline,8-Speed A/T,At least 1 accident or damage reported,22000.0,20126.355555555558,1873.6444444444423
+2021,26800,Lexus,IS 350 F Sport,Gasoline,8-Speed A/T,None reported,44000.0,48753.95972222222,4753.959722222222
+2022,3552,Lucid,Air Grand Touring,,1-Speed A/T,None reported,119999.0,78269.59722222222,41729.40277777778
+2018,18500,Bentley,Bentayga Onyx Edition,Gasoline,8-Speed A/T,None reported,115000.0,116632.9536706349,1632.9536706349027
+2014,36670,Porsche,911 Carrera 4S,Gasoline,Transmission w/Dual Shift Mode,None reported,82499.0,75312.63194444445,7186.3680555555475
+2022,17000,Ford,Bronco Badlands Advanced,Gasoline,10-Speed A/T,None reported,69999.0,59618.059722222206,10380.940277777794
+2000,97500,Chevrolet,Corvette Base,Gasoline,6-Speed M/T,None reported,10000.0,19942.74027777778,9942.740277777779
+2013,15500,Chevrolet,Corvette Grand Sport,Gasoline,Transmission w/Dual Shift Mode,None reported,45000.0,51030.65863247864,6030.65863247864
+2020,41500,Land,Rover Range Rover HSE SWB,Hybrid,8-Speed A/T,None reported,68000.0,58728.54305555554,9271.456944444457
+2015,74000,BMW,M3 Base,Gasoline,M/T,None reported,40000.0,39437.688492063506,562.3115079364943
+2019,107714,RAM,1500 Laramie,Gasoline,8-Speed Automatic,None reported,34918.0,28520.318055555555,6397.6819444444445
+2007,138000,Toyota,Camry Solara SLE,Gasoline,5-Speed A/T,None reported,6800.0,18011.127777777776,11211.127777777776
+2012,69000,Volvo,XC70 T6 Platinum,Gasoline,A/T,At least 1 accident or damage reported,15900.0,17956.95928571429,2056.959285714289
+2017,101800,Land,Rover Range Rover 5.0L Supercharged,Gasoline,A/T,None reported,36500.0,27446.82202380952,9053.17797619048
+2016,10431,Porsche,Cayman Base,Gasoline,7-Speed A/T,None reported,50999.0,123336.78555555553,72337.78555555553
+2015,98000,BMW,640 Gran Coupe i xDrive,Gasoline,Transmission w/Dual Shift Mode,None reported,22500.0,33321.4125,10821.412499999999
+2009,107500,Ford,Focus SE,Gasoline,A/T,None reported,9500.0,8262.686574074074,1237.313425925926
+2012,141525,Land,Rover LR4 Lux,Gasoline,A/T,None reported,14490.0,12749.358134920632,1740.6418650793676
+2021,50648,Chevrolet,Trailblazer LT,Gasoline,Automatic CVT,None reported,23995.0,32745.681111111113,8750.681111111113
+2021,25968,Jeep,Grand Cherokee L Limited,Gasoline,8-Speed Automatic,None reported,38405.0,39320.00637566137,915.0063756613672
+2021,51105,Jeep,Wrangler Unlimited 4xe Sahara,Hybrid,8-Speed Automatic,None reported,42700.0,36969.03666666667,5730.963333333333
+2023,2500,GMC,Sierra 1500 Denali Ultimate,Gasoline,10-Speed A/T,None reported,84000.0,81557.69444444445,2442.3055555555475
+2022,18465,Ford,F-150 XLT,Gasoline,10-Speed A/T,None reported,47500.0,54363.37833333333,6863.378333333327
+2020,26177,Chevrolet,Silverado 1500 RST,Gasoline,Automatic,,41986.0,40321.976111111115,1664.0238888888853
+2021,66500,Cadillac,XT5 Premium Luxury,Gasoline,A/T,None reported,28500.0,66068.17361111111,37568.17361111111
+2015,91700,Mazda,Mazda3 i SV,Gasoline,A/T,None reported,12000.0,32587.83068783068,20587.83068783068
+2008,100900,Nissan,Xterra S,Gasoline,A/T,None reported,6999.0,8140.037645502644,1141.0376455026444
+2015,97300,Porsche,Cayenne Diesel,Diesel,8-Speed A/T,None reported,29995.0,33947.45694444444,3952.4569444444423
+1993,115000,Ford,F-250 XL SuperCab H/D,–,A/T,None reported,21900.0,11192.890277777777,10707.109722222223
+2021,17300,Ford,Mustang EcoBoost,Gasoline,10-Speed A/T,None reported,31000.0,48156.665714285715,17156.665714285715
+2020,10906,BMW,M8 Competition,Gasoline,Automatic,None reported,96998.0,64826.61546296294,32171.38453703706
+2020,37500,Porsche,Cayenne AWD,Gasoline,8-Speed A/T,None reported,59900.0,75377.16333333333,15477.16333333333
+2006,134000,Nissan,Frontier SE Crew Cab,Gasoline,A/T,At least 1 accident or damage reported,8500.0,11811.505555555554,3311.5055555555537
+2016,62000,Mercedes-Benz,AMG C AMG C 63,Gasoline,Transmission w/Dual Shift Mode,None reported,40000.0,23716.660416666666,16283.339583333334
+2012,148000,Chevrolet,Avalanche 1500 LT,E85 Flex Fuel,A/T,None reported,18000.0,12621.830000000004,5378.169999999996
+2012,239000,Lexus,RX 450h Base,Hybrid,A/T,None reported,7000.0,12824.786309523808,5824.786309523808
+2020,57785,Land,Rover Range Rover HSE SWB,Hybrid,A/T,None reported,63995.0,59293.04146825398,4701.958531746022
+2014,95400,INFINITI,QX60 Base,Gasoline,A/T,,14195.0,21423.724007936504,7228.724007936504
+2023,2425,Audi,Q5 Premium,Hybrid,Automatic,None reported,42998.0,55422.411944444444,12424.411944444444
+2003,71000,Jeep,Wrangler SE,Gasoline,5-Speed M/T,None reported,12499.0,16617.315674603175,4118.315674603175
+2018,19000,Porsche,911 Targa 4 GTS,Gasoline,7-Speed A/T,None reported,145000.0,104242.31948412699,40757.68051587301
+2023,3389,Acura,TLX,Gasoline,Automatic,None reported,38598.0,51586.81111111112,12988.811111111121
+2020,92000,Cadillac,Escalade ESV Platinum,Gasoline,A/T,None reported,50000.0,48213.72083333333,1786.2791666666672
+2023,1094,Nissan,Rogue SV,Gasoline,Automatic CVT,None reported,30999.0,56453.22055555555,25454.22055555555
+2009,133409,Nissan,370Z Touring,Gasoline,6-Speed M/T,At least 1 accident or damage reported,14999.0,10570.184960317458,4428.815039682542
+2002,77200,Saab,9-3 SE,Gasoline,5-Speed M/T,None reported,7500.0,18150.584722222226,10650.584722222226
+2017,96343,GMC,Sierra 2500 Denali,Diesel,6-Speed A/T,At least 1 accident or damage reported,53000.0,39549.58472222223,13450.41527777777
+2022,13464,RAM,1500 Laramie,Gasoline,8-Speed Automatic,None reported,46999.0,46792.00803571429,206.99196428571304
+2023,2900,BMW,M8 Gran Coupe Competition,Gasoline,8-Speed A/T,None reported,117500.0,93485.31666666667,24014.683333333334
+2002,179000,Dodge,Ram 1500 Quad Cab,Gasoline,A/T,At least 1 accident or damage reported,6500.0,11301.71111111111,4801.71111111111
+2004,215000,Lexus,GX 470 Base,Gasoline,5-Speed A/T,At least 1 accident or damage reported,7350.0,10752.404166666667,3402.404166666667
+1994,89144,Nissan,Pickup Truck XE,–,A/T,None reported,5899.0,14715.929404761904,8816.929404761904
+2022,5400,Chevrolet,Corvette Stingray w/3LT,Gasoline,8-Speed A/T,None reported,89900.0,70402.72361111111,19497.276388888888
+2022,12209,Land,Rover Defender,Gasoline,8-Speed Automatic,None reported,104900.0,100020.21388888887,4879.786111111127
+2017,25000,BMW,X6 M Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,65000.0,48231.60654040404,16768.393459595958
+2015,47800,FIAT,500 Sport,Gasoline,A/T,At least 1 accident or damage reported,11500.0,26415.028611111113,14915.028611111113
+2004,92500,Porsche,Cayenne Turbo,Gasoline,Transmission w/Dual Shift Mode,None reported,12000.0,35821.34833333334,23821.348333333342
+2014,106731,Lexus,LS 460 L,Gasoline,8-Speed A/T,At least 1 accident or damage reported,30000.0,22088.077777777777,7911.922222222223
+2021,38012,RAM,1500 Laramie,Gasoline,8-Speed Automatic,None reported,45277.0,41410.927777777775,3866.072222222225
+2020,67072,Ford,Expedition Max XLT,Gasoline,A/T,None reported,38500.0,27822.891468253965,10677.108531746035
+2023,4457,Audi,S8 4.0T quattro,Gasoline,Automatic,None reported,107900.0,52912.40694444444,54987.59305555556
+2019,58000,GMC,Sierra 2500 Base,E85 Flex Fuel,A/T,None reported,36500.0,39447.48027777777,2947.480277777773
+2022,19361,Toyota,Camry XSE,Gasoline,Automatic,None reported,38298.0,44626.32916666667,6328.32916666667
+2018,84054,Subaru,Crosstrek 2.0i Limited,Gasoline,CVT Transmission,None reported,21499.0,30264.437500000004,8765.437500000004
+2012,33000,Mitsubishi,Lancer Evolution GSR,Gasoline,5-Speed M/T,None reported,34999.0,24455.820833333328,10543.179166666672
+2021,12500,Toyota,Supra 3.0 Premium,Gasoline,A/T,None reported,53500.0,37735.2211111111,15764.778888888897
+2018,42650,Audi,TT 2.0T,Gasoline,Transmission w/Dual Shift Mode,None reported,31990.0,35392.71063492064,3402.710634920637
+2004,122000,Subaru,Forester 2.5 XT,Gasoline,5-Speed M/T,At least 1 accident or damage reported,9999.0,14310.045833333332,4311.045833333332
+2022,20000,Kia,Niro EV EX,,1-Speed A/T,None reported,29998.0,38615.70373015872,8617.703730158719
+2013,43903,Hyundai,Sonata SE,Gasoline,A/T,At least 1 accident or damage reported,12500.0,19794.80388888889,7294.803888888891
+2003,71000,Subaru,Baja Base,Gasoline,5-Speed M/T,None reported,14900.0,17831.732341269842,2931.7323412698424
+2004,176261,Honda,CR-V LX,Gasoline,M/T,None reported,3750.0,16288.902777777777,12538.902777777777
+2019,24500,Audi,Q5 2.0T Premium Plus,Gasoline,A/T,None reported,31000.0,38957.366666666676,7957.366666666676
+2017,84129,Hyundai,Sonata Sport,Gasoline,6-Speed Automatic,None reported,14599.0,29212.763888888883,14613.763888888883
+2019,49208,Land,Rover Range Rover 3.0L V6 Supercharged HSE,Gasoline,Transmission w/Dual Shift Mode,None reported,62425.0,52712.43361111111,9712.566388888888
+2010,155000,Mazda,CX-9 Grand Touring,Gasoline,6-Speed A/T,None reported,8300.0,15417.486111111113,7117.486111111113
+2022,9400,Hyundai,Kona EV SEL,,1-Speed A/T,None reported,31999.0,37944.03777777777,5945.0377777777685
+2014,125000,Land,Rover Range Rover Sport Supercharged,E85 Flex Fuel,8-Speed A/T,At least 1 accident or damage reported,22500.0,18270.97361111111,4229.026388888891
+2016,96000,Mercedes-Benz,G-Class G 550 4MATIC,Gasoline,A/T,None reported,65000.0,39983.83833333333,25016.161666666667
+2020,38800,Jaguar,F-PACE SVR,Gasoline,Transmission w/Dual Shift Mode,None reported,57500.0,45001.983611111114,12498.016388888886
+2014,86500,BMW,435 i,Gasoline,A/T,None reported,20900.0,19143.927063492065,1756.072936507935
+2016,135000,Dodge,Durango R/T,Gasoline,A/T,None reported,20000.0,15636.776567460318,4363.223432539682
+2021,17836,Ford,Edge SEL,Gasoline,8-Speed Automatic,None reported,31933.0,34138.82376984126,2205.823769841263
+2012,190000,Buick,Regal Turbo - Premium 1,Gasoline,6-Speed A/T,At least 1 accident or damage reported,6000.0,16203.586111111106,10203.586111111106
+2019,19000,RAM,1500 Classic Warlock,E85 Flex Fuel,8-Speed Automatic,At least 1 accident or damage reported,33242.0,39710.07916666667,6468.07916666667
+2014,33088,Porsche,Cayman S,Gasoline,7-Speed A/T,None reported,49750.0,74773.29166666666,25023.291666666657
+2015,82000,Audi,A5 2.0T Premium Plus,Gasoline,8-Speed A/T,None reported,17000.0,19631.049722222222,2631.049722222222
+2011,177702,Toyota,Camry SE,Gasoline,A/T,At least 1 accident or damage reported,7700.0,13691.90476190476,5991.90476190476
+2015,27000,Chevrolet,Camaro 2SS,Gasoline,Transmission w/Dual Shift Mode,None reported,33000.0,47438.707929292934,14438.707929292934
+2022,26716,Kia,Telluride SX,Gasoline,Automatic,None reported,47541.0,39671.36428571429,7869.635714285709
+2005,155000,Chevrolet,Colorado Z85,Gasoline,A/T,At least 1 accident or damage reported,7995.0,14041.580555555556,6046.580555555556
+1993,168000,Nissan,300ZX Base,–,5-Speed M/T,None reported,7000.0,17554.391666666666,10554.391666666666
+2015,68749,Ford,F-250 Lariat,Diesel,Transmission w/Dual Shift Mode,None reported,45000.0,50200.36555555556,5200.36555555556
+2015,54259,Cadillac,CTS 3.6L Luxury,Gasoline,8-Speed Automatic,None reported,19425.0,28614.132222222226,9189.132222222226
+2018,83424,Tesla,Model S 100D,,1-Speed A/T,None reported,45000.0,35722.27138888889,9277.72861111111
+2023,655,Rivian,R1S Adventure Package,,1-Speed A/T,None reported,94500.0,92257.0138888889,2242.986111111095
+2011,140401,Chevrolet,Tahoe LTZ,E85 Flex Fuel,6-Speed A/T,At least 1 accident or damage reported,16000.0,12187.781944444441,3812.2180555555587
+2008,157500,Ford,F-250 XLT Crew Cab Super Duty,Gasoline,5-Speed A/T,At least 1 accident or damage reported,15000.0,10407.988333333333,4592.011666666667
+2021,45867,RAM,2500 Big Horn,Gasoline,Automatic,None reported,43449.0,46675.30416666667,3226.3041666666686
+2007,169613,Ford,Mustang Premium,Gasoline,A/T,At least 1 accident or damage reported,5900.0,7317.416666666668,1417.4166666666679
+2017,41932,Toyota,Corolla iM Base,Gasoline,6-Speed M/T,None reported,18700.0,39407.38472222223,20707.384722222232
+2019,50000,Audi,Q5 2.0T Premium Plus,Gasoline,7-Speed A/T,At least 1 accident or damage reported,27000.0,39272.82208333334,12272.82208333334
+2018,98995,Ford,Expedition Limited,Gasoline,Automatic,None reported,34998.0,26499.327182539684,8498.672817460316
+2019,39615,Alfa,Romeo Stelvio Ti Sport,Gasoline,"Automatic, 8-Spd",None reported,28900.0,33992.66333333334,5092.6633333333375
+2022,4760,Mercedes-Benz,Maybach S 580 4MATIC,Gasoline,9-Speed Automatic,None reported,229000.0,190480.74940476194,38519.25059523806
+2017,103338,Kia,Optima SX Turbo,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,17238.0,27171.26222222222,9933.26222222222
+2016,49083,Land,Rover Discovery Sport HSE,Gasoline,9-Speed Automatic,None reported,21590.0,35775.537777777776,14185.537777777776
+2023,11400,Toyota,4Runner TRD Sport,Gasoline,A/T,None reported,46000.0,45534.773888888885,465.22611111111473
+2009,135606,Porsche,Cayenne GTS,Gasoline,Transmission w/Dual Shift Mode,None reported,15000.0,31680.37111111112,16680.37111111112
+2006,19500,Lamborghini,Gallardo SE,Gasoline,6-Speed A/T,None reported,129000.0,146560.00777777776,17560.007777777762
+2015,136390,INFINITI,QX80 Base,Gasoline,7-Speed Automatic,None reported,20470.0,14617.996388888889,5852.003611111111
+2021,23600,Jaguar,E-PACE 300 Sport,Hybrid,9-Speed A/T,None reported,42999.0,45288.86944444443,2289.8694444444336
+2005,131800,GMC,Sierra 1500 SLE Crew Cab,Gasoline,4-Speed A/T,At least 1 accident or damage reported,5800.0,12197.031944444445,6397.031944444445
+2008,133500,BMW,M3 Base,Gasoline,6-Speed M/T,None reported,18500.0,21584.837500000005,3084.837500000005
+1998,152195,Chevrolet,Corvette Base,Gasoline,A/T,None reported,9900.0,15940.019444444448,6040.019444444448
+2019,47523,Audi,A5 2.0T Premium Plus,Gasoline,Transmission w/Dual Shift Mode,None reported,31000.0,48052.10166666666,17052.101666666662
+1997,50000,Jaguar,XK8 Base,Gasoline,A/T,None reported,6000.0,13768.923055555559,7768.923055555559
+2012,54000,Audi,A7 Premium,Gasoline,8-Speed A/T,At least 1 accident or damage reported,36880.0,30426.227222222227,6453.772777777773
+2010,52246,Ford,F-250 XLT,Diesel,6-Speed Manual,None reported,26095.0,31783.016666666663,5688.016666666663
+2022,8000,Ford,Mustang Mach-E GT,,1-Speed A/T,None reported,60999.0,58221.305833333325,2777.6941666666753
+2013,98000,Chevrolet,Avalanche LTZ,E85 Flex Fuel,6-Speed A/T,At least 1 accident or damage reported,27499.0,20934.337500000005,6564.662499999995
+2022,12080,Tesla,Model 3 Base,,A/T,None reported,36750.0,60145.641298701295,23395.641298701295
+2018,49279,Chevrolet,Bolt EV LT,,1-Speed A/T,None reported,17500.0,32134.154166666667,14634.154166666667
+2006,106000,BMW,M5 Base,Gasoline,Transmission w/Dual Shift Mode,None reported,19500.0,20360.083611111113,860.083611111113
+2022,24115,Tesla,Model Y Performance,,A/T,None reported,46500.0,60292.22101851853,13792.221018518532
+2008,146500,Audi,RS 4 4.2 quattro L,Gasoline,6-Speed M/T,At least 1 accident or damage reported,30000.0,17143.094444444443,12856.905555555557
+2013,18494,Porsche,911 Carrera S,Gasoline,7-Speed M/T,,86900.0,91714.16388888888,4814.163888888885
+2016,75479,BMW,X5 xDrive50i,Gasoline,Transmission w/Dual Shift Mode,None reported,27899.0,23874.15638888889,4024.8436111111114
+2011,129999,BMW,M3 Base,Gasoline,6-Speed M/T,None reported,29999.0,21756.72888888889,8242.27111111111
+2004,154000,Lexus,GX 470 Base,Gasoline,A/T,At least 1 accident or damage reported,10000.0,7445.412777777778,2554.5872222222224
+2022,16238,Mercedes-Benz,EQS 450+ Base,,1-Speed A/T,None reported,62479.0,78389.62329365079,15910.623293650788
+2020,58000,GMC,Acadia SLE,Gasoline,9-Speed A/T,None reported,27700.0,29490.53952380952,1790.5395238095189
+2016,100000,Lincoln,MKC Reserve,Gasoline,Transmission w/Dual Shift Mode,None reported,24000.0,20834.643214285712,3165.356785714288
+2016,115600,Lincoln,Navigator L Select,Gasoline,6-Speed A/T,None reported,22500.0,14606.776150793652,7893.223849206348
+2021,13180,Toyota,C-HR LE,Gasoline,CVT-F,None reported,23998.0,40128.034722222226,16130.034722222226
+2002,137000,Ford,Excursion Limited Ultimate,Diesel,4-Speed A/T,None reported,15000.0,21451.61388888889,6451.613888888889
+2023,2000,Mercedes-Benz,AMG GLS 63 4MATIC,Hybrid,9-Speed A/T,None reported,175000.0,116963.48388888889,58036.51611111111
+2021,19513,Maserati,Levante GTS,Gasoline,8-Speed Automatic,At least 1 accident or damage reported,84645.0,53360.32361111112,31284.67638888888
+2017,57918,Land,Rover Discovery HSE LUXURY,Gasoline,Transmission w/Dual Shift Mode,None reported,33500.0,42220.5444047619,8720.544404761902
+2006,66840,Chevrolet,Monte Carlo SS,Gasoline,A/T,At least 1 accident or damage reported,12000.0,17362.697916666668,5362.697916666668
+2006,65000,Porsche,911 Carrera C4S,Gasoline,6-Speed M/T,,43000.0,48521.30638888889,5521.306388888886
+2012,7982,BMW,M3 Base,Gasoline,7-Speed A/T,,51900.0,56152.18027777779,4252.180277777792
+2012,118000,BMW,X5 M Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,17000.0,12840.573611111111,4159.426388888889
+2018,32000,Mercedes-Benz,Metris Base,Gasoline,Transmission w/Dual Shift Mode,None reported,44900.0,85388.0188888889,40488.018888888895
+2020,40000,Mercedes-Benz,AMG GT 63 S 4-Door,Gasoline,9-Speed A/T,None reported,112500.0,53834.28194444443,58665.71805555557
+2022,7652,Chevrolet,Camaro LT1,Gasoline,Automatic,None reported,39998.0,56754.663888888885,16756.663888888885
+2008,29586,Chevrolet,Trailblazer SS,Gasoline,A/T,None reported,47900.0,23382.577222222226,24517.422777777774
+2021,36267,Acura,RDX w/Advance Package,Gasoline,Automatic,None reported,39798.0,47073.98388888889,7275.983888888892
+2022,9728,Porsche,Taycan Base,,A/T,None reported,89000.0,113857.31444444442,24857.31444444442
+2018,51850,INFINITI,Q50 3.0t Red Sport 400,Gasoline,Transmission w/Dual Shift Mode,None reported,28900.0,33499.49388888889,4599.493888888886
+2022,30301,Ford,Expedition Timberline,Gasoline,10-Speed Automatic,None reported,68420.0,58007.49924603173,10412.50075396827
+2018,53450,Cadillac,Escalade Luxury,Gasoline,10-Speed A/T,None reported,49999.0,50601.1336111111,602.1336111111013
+2007,38800,Lamborghini,Gallardo Base,Gasoline,Transmission w/Dual Shift Mode,None reported,100000.0,206081.5883333333,106081.58833333329
+2017,55000,Cadillac,Escalade Premium Luxury,Gasoline,8-Speed A/T,At least 1 accident or damage reported,49900.0,28330.969444444443,21569.030555555557
+2019,39000,Lexus,ES 350 Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,34000.0,36864.18472222223,2864.1847222222277
+2005,25250,Lotus,Elise Base,Gasoline,M/T,,44000.0,36924.038888888885,7075.961111111115
+2023,4786,Tesla,Model Y Long Range,,A/T,None reported,48000.0,54375.86694444445,6375.866944444453
+2023,195,Ford,Transit-350 Base,Gasoline,10-Speed A/T,None reported,87500.0,69429.92287698413,18070.07712301587
+2012,125000,Audi,A4 2.0T Premium,Gasoline,8-Speed A/T,None reported,10500.0,11166.818888888887,666.8188888888872
+2018,29294,Audi,A7 3.0T Premium Plus,Gasoline,A/T,None reported,39999.0,31484.325793650794,8514.674206349206
+2020,41250,Nissan,Pathfinder S,Gasoline,CVT Transmission,None reported,21865.0,27005.140277777777,5140.140277777777
+2021,12000,Audi,S7 2.9T Prestige,Hybrid,8-Speed A/T,None reported,77500.0,63357.421666666676,14142.578333333324
+2023,9095,Ford,Mustang Mach-E GT,,A/T,None reported,59000.0,62326.821388888886,3326.821388888886
+2016,89000,BMW,X5 xDrive35i,Gasoline,8-Speed A/T,None reported,24000.0,22006.71861111111,1993.2813888888886
+2017,59400,Mercedes-Benz,C-Class C 300,Gasoline,7-Speed A/T,At least 1 accident or damage reported,21000.0,44038.743055555555,23038.743055555555
+2007,59700,Toyota,Camry XLE,Gasoline,6-Speed A/T,None reported,9500.0,20333.978769841266,10833.978769841266
+2020,18200,BMW,X1 xDrive28i,Gasoline,A/T,At least 1 accident or damage reported,29500.0,49915.28055555555,20415.280555555553
+2016,70503,Cadillac,SRX Luxury Collection,Gasoline,6-Speed A/T,None reported,15500.0,26122.562777777777,10622.562777777777
+2019,9500,Porsche,718 Cayman S,Gasoline,7-Speed A/T,At least 1 accident or damage reported,69000.0,127596.48003968252,58596.480039682516
+2018,86000,Ford,Explorer Limited,Gasoline,Transmission w/Dual Shift Mode,None reported,26900.0,28470.123888888884,1570.1238888888838
+2020,45468,Tesla,Model 3 Performance,,1-Speed A/T,None reported,45999.0,54832.179761904765,8833.179761904765
+2005,4400,Porsche,Carrera GT Base,Gasoline,6-Speed M/T,None reported,1599000.0,109199.35870370369,1489800.6412962964
+2020,29500,Land,Rover Range Rover Velar P250 S R-Dynamic,Gasoline,A/T,None reported,45000.0,67457.06333333334,22457.06333333334
+2022,29500,Dodge,Challenger SXT,Gasoline,8-Speed A/T,None reported,31000.0,55590.13277777776,24590.132777777762
+2022,85200,Chevrolet,Silverado 3500 LTZ,Diesel,10-Speed A/T,None reported,67500.0,57605.576111111106,9894.423888888894
+2012,206000,Nissan,Pathfinder Silver,Gasoline,Transmission w/Dual Shift Mode,None reported,5000.0,20525.66666666667,15525.666666666672
+2007,36500,Dodge,Ram 1500 ST,Gasoline,A/T,None reported,16000.0,15083.624444444444,916.3755555555563
+2021,51808,Ford,F-150 XLT,Gasoline,10-Speed Automatic,None reported,42388.0,45876.5075,3488.5074999999997
+2007,99000,Cadillac,Escalade EXT Base,Gasoline,6-Speed A/T,None reported,22999.0,9261.843650793651,13737.156349206349
+2020,20800,Chevrolet,Trax LS,Gasoline,6-Speed A/T,None reported,19000.0,41856.00277777778,22856.00277777778
+2016,36000,Ford,Mustang GT,Gasoline,6-Speed M/T,At least 1 accident or damage reported,31000.0,27496.088888888888,3503.9111111111124
+2014,84709,BMW,328 i,Gasoline,8-Speed A/T,None reported,13800.0,21016.353611111117,7216.353611111117
+2012,126000,Porsche,Cayenne S,Gasoline,Transmission w/Dual Shift Mode,None reported,17999.0,29815.28777777778,11816.28777777778
+2008,95798,Volkswagen,GTI Base,Gasoline,6-Speed M/T,None reported,9850.0,18462.59611111111,8612.59611111111
+2015,67647,Tesla,Model S 85D,,1-Speed A/T,None reported,28000.0,27649.61472222222,350.38527777777927
+2005,64000,Mercedes-Benz,CLK-Class 500 Cabriolet,Gasoline,7-Speed A/T,None reported,12995.0,15528.737896825398,2533.737896825398
+2011,130000,Chevrolet,Equinox LT,Gasoline,6-Speed A/T,At least 1 accident or damage reported,7000.0,18114.50277777778,11114.50277777778
+2016,49600,Chevrolet,Camaro 2SS,Gasoline,8-Speed A/T,None reported,32500.0,37621.364166666666,5121.364166666666
+2013,139355,Audi,S4 3.0T Premium Plus,Gasoline,7-Speed A/T,None reported,20900.0,14423.09722222222,6476.902777777779
+2018,65900,Lexus,GX 460 Base,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,34700.0,39594.89583333333,4894.8958333333285
+2023,16800,Volkswagen,ID.4 Pro S,,1-Speed A/T,None reported,45000.0,39738.39722222222,5261.602777777778
+2014,80354,Toyota,Prius Two,Hybrid,A/T,At least 1 accident or damage reported,13310.0,21333.50833333334,8023.508333333339
+2013,110000,Chevrolet,Sonic LT,–,A/T,None reported,7500.0,18168.111746031744,10668.111746031744
+2023,9000,Chevrolet,Corvette Stingray w/3LT,Gasoline,8-Speed A/T,None reported,92000.0,75146.0201388889,16853.979861111104
+2023,500,Toyota,Sienna XSE 25th Anniversary,Hybrid,A/T,None reported,59500.0,74116.53287037039,14616.532870370385
+2022,3420,Rolls-Royce,Cullinan,Gasoline,8-Speed Automatic,None reported,399950.0,558754.2013888889,158804.20138888888
+2019,12985,Mercedes-Benz,AMG E 63 S 4MATIC,Gasoline,9-Speed A/T,At least 1 accident or damage reported,96000.0,67724.418531746,28275.581468253993
+2010,72000,Ford,Transit Connect XLT,Gasoline,A/T,At least 1 accident or damage reported,10900.0,13004.018472222222,2104.018472222222
+2018,74600,Subaru,Crosstrek 2.0i Limited,Gasoline,Transmission w/Dual Shift Mode,None reported,24000.0,33331.438888888886,9331.438888888886
+2014,37060,Ford,Mustang GT Premium,Gasoline,6-Speed M/T,None reported,28500.0,26711.255555555552,1788.7444444444482
+2023,255,Lamborghini,Huracan Tecnica Coupe,Gasoline,Automatic,None reported,359991.0,282222.64370370365,77768.35629629635
+2014,125450,BMW,M235 i,Gasoline,6-Speed M/T,None reported,17200.0,15205.256388888894,1994.7436111111056
+2006,91300,Dodge,Charger R/T,Gasoline,5-Speed A/T,None reported,9200.0,11618.582222222223,2418.582222222223
+2022,4004,Mazda,CX-30 2.5 S Select Package,Gasoline,6-Speed A/T,None reported,25500.0,44398.99583333334,18898.99583333334
+2013,130000,Mercedes-Benz,SL-Class SL 550,Gasoline,A/T,At least 1 accident or damage reported,26900.0,23360.860092592597,3539.1399074074034
+2023,6423,Kia,Telluride S,Gasoline,A/T,None reported,42500.0,44356.183333333334,1856.1833333333343
+2016,78101,Mercedes-Benz,S-Class S 550,Gasoline,7-Speed A/T,None reported,34500.0,26251.583333333336,8248.416666666664
+2008,111300,Toyota,Avalon Limited,Gasoline,Transmission w/Dual Shift Mode,None reported,7900.0,15133.049960317461,7233.049960317461
+2010,138700,Nissan,Murano SL,Gasoline,CVT Transmission,At least 1 accident or damage reported,7000.0,7095.079166666666,95.07916666666642
+2018,24882,Porsche,Panamera 4,Gasoline,Transmission w/Dual Shift Mode,None reported,59800.0,127902.5577777778,68102.5577777778
+2015,36670,Mercedes-Benz,SL-Class SL400,Gasoline,Automatic,None reported,39998.0,37639.30694444445,2358.693055555552
+2016,96000,Porsche,Cayenne E-Hybrid S,Plug-In Hybrid,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,23000.0,36900.60638888889,13900.60638888889
+2016,37700,Dodge,Challenger SRT 392,–,8-Speed A/T,At least 1 accident or damage reported,38000.0,30546.583055555555,7453.416944444445
+2023,6548,Toyota,bZ4X Limited,,Automatic,None reported,41999.0,49574.96083333334,7575.960833333338
+2015,68860,Subaru,Legacy 2.5i Premium,Gasoline,CVT Transmission,At least 1 accident or damage reported,15000.0,20859.313888888886,5859.313888888886
+2017,34845,Dodge,Durango GT,Gasoline,A/T,At least 1 accident or damage reported,30000.0,23342.619166666667,6657.380833333333
+2010,138071,Toyota,Yaris Base,Gasoline,5-Speed M/T,None reported,5000.0,18215.469444444447,13215.469444444447
+2006,118000,Hummer,H3 Base,Gasoline,A/T,None reported,17900.0,13721.913888888888,4178.086111111112
+2005,147589,Buick,Rainier CXL,Gasoline,A/T,At least 1 accident or damage reported,2800.0,11402.484722222225,8602.484722222225
+2001,111000,Pontiac,Firebird Base,Gasoline,A/T,None reported,11000.0,11329.267658730156,329.26765873015574
+2016,76495,Volkswagen,CC 2.0T Sport,Gasoline,A/T,At least 1 accident or damage reported,13000.0,26473.50416666667,13473.50416666667
+2020,28357,Jaguar,F-PACE S,Gasoline,Automatic,None reported,47598.0,44988.28722222222,2609.7127777777787
+2022,6200,Chevrolet,Corvette Stingray w/1LT,Gasoline,Transmission w/Dual Shift Mode,None reported,99999.0,74580.32777777778,25418.672222222216
+1998,120000,Acura,Integra LS,Gasoline,4-Speed A/T,At least 1 accident or damage reported,5500.0,17046.444444444445,11546.444444444445
+2018,28800,Mercedes-Benz,AMG C 43 Base 4MATIC,Gasoline,9-Speed A/T,None reported,48000.0,48201.303531746016,201.30353174601623
+2019,50000,Buick,Encore Preferred,Gasoline,6-Speed A/T,None reported,18795.0,38017.058333333334,19222.058333333334
+2005,1897,Ford,GT,Gasoline,Manual,None reported,429998.0,64014.438392857155,365983.56160714285
+2015,32000,Maserati,GranTurismo Sport,Gasoline,A/T,None reported,36000.0,28433.716349206345,7566.283650793655
+2008,148740,Subaru,Impreza WRX,Gasoline,5-Speed M/T,At least 1 accident or damage reported,14500.0,7490.104166666668,7009.895833333332
+2021,17850,Ford,Mustang Mach-E Premium,,A/T,None reported,41999.0,46053.39305555557,4054.3930555555708
+2022,15577,Nissan,Kicks S,Gasoline,Automatic CVT,None reported,19599.0,33591.387500000004,13992.387500000004
+2017,19324,Mercedes-Benz,AMG GT AMG GT,Gasoline,Transmission w/Dual Shift Mode,None reported,75000.0,86711.21527777777,11711.215277777766
+2012,140500,Chevrolet,Express 2500 Work Van,E85 Flex Fuel,A/T,None reported,11800.0,12608.463333333337,808.4633333333368
+2019,48500,Audi,SQ5 3.0T Prestige,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,43500.0,42817.66305555556,682.3369444444397
+2003,179400,Hummer,H2 Base,Gasoline,A/T,At least 1 accident or damage reported,15000.0,12511.898611111108,2488.101388888892
+2008,196000,Volvo,XC90 3.2,Gasoline,A/T,None reported,6499.0,6523.485555555556,24.485555555555948
+2024,456,BMW,M3 CS,Gasoline,Transmission w/Dual Shift Mode,None reported,128995.0,83133.30435185184,45861.69564814816
+2018,49500,Audi,A3 2.0T Tech Premium,Gasoline,6-Speed A/T,None reported,25000.0,32772.77222222222,7772.772222222222
+2014,66150,Audi,RS 7 4.0T Prestige,Gasoline,8-Speed A/T,At least 1 accident or damage reported,47995.0,33664.41388888889,14330.586111111108
+2018,61000,Porsche,Panamera Base,Gasoline,Transmission w/Dual Shift Mode,None reported,57500.0,46613.47138888889,10886.528611111113
+2018,74422,Mercedes-Benz,GLS 550 Base 4MATIC,Gasoline,Automatic,None reported,44798.0,45787.60583333334,989.6058333333422
+2008,94653,BMW,750 i,Gasoline,A/T,At least 1 accident or damage reported,7300.0,11506.090277777777,4206.090277777777
+2022,13610,Hyundai,Santa Fe SE,Gasoline,8-Speed Automatic,None reported,27450.0,27953.19750000001,503.1975000000093
+2017,84000,Audi,S3 2.0T Premium Plus,Gasoline,6-Speed A/T,None reported,31000.0,38705.45416666667,7705.45416666667
+2007,11025,Chevrolet,Corvette Z06,Gasoline,6-Speed M/T,None reported,47500.0,50405.43547619049,2905.4354761904906
+2018,36000,Volkswagen,Golf R 4-Door w/DCC & Navigation,Gasoline,7-Speed A/T,At least 1 accident or damage reported,32000.0,31559.020277777785,440.97972222221506
+2019,37161,Chevrolet,Blazer 1LT,Gasoline,9-Speed Automatic,None reported,26990.0,41888.02583333334,14898.02583333334
+2021,17570,Lexus,ES 250 Base,Gasoline,Automatic,None reported,39998.0,47887.087222222224,7889.087222222224
+2016,172600,Chevrolet,Silverado 2500 LTZ,Diesel,A/T,At least 1 accident or damage reported,32500.0,28372.877222222218,4127.122777777782
+2004,90625,Toyota,Avalon XLS,Gasoline,A/T,None reported,5500.0,14191.817896825396,8691.817896825396
+2016,63300,Land,Rover LR4 HSE LUX Landmark Edition,Gasoline,8-Speed A/T,None reported,31000.0,38060.91027777778,7060.910277777781
+2015,142792,GMC,Yukon SLT,Gasoline,6-Speed A/T,None reported,22999.0,17631.920833333334,5367.079166666666
+2014,35900,Ford,F-250 XL,E85 Flex Fuel,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,27900.0,27690.902777777774,209.09722222222626
+2021,13566,Audi,S5 3.0T Prestige,Gasoline,1-Speed Automatic,None reported,57900.0,65141.829999999994,7241.8299999999945
+2021,7250,Nissan,Titan SV,Gasoline,9-Speed A/T,None reported,38000.0,43759.59722222221,5759.597222222212
+2020,67400,Toyota,Tundra 1794,Gasoline,A/T,None reported,47500.0,39561.77916666666,7938.22083333334
+2021,46707,Mazda,CX-9 Grand Touring,Gasoline,6-Speed Automatic,At least 1 accident or damage reported,32541.0,33624.22396825397,1083.223968253973
+2021,850,Rolls-Royce,Ghost Base,Gasoline,A/T,None reported,314900.0,485668.1666666667,170768.1666666667
+2003,109000,Hummer,H2 Base,Gasoline,A/T,None reported,17500.0,14777.744047619046,2722.255952380954
+2019,33000,Volkswagen,Golf GTI 2.0T SE 4-Door,Gasoline,6-Speed M/T,None reported,27500.0,28366.55472222222,866.5547222222194
+2017,81880,Audi,Q5 2.0T Premium Plus,E85 Flex Fuel,8-Speed Automatic,None reported,21375.0,33817.851388888885,12442.851388888885
+2008,187000,GMC,Sierra 1500 SLE1 Extended Cab,–,4-Speed A/T,At least 1 accident or damage reported,6100.0,16132.06388888889,10032.06388888889
+2022,30455,Chevrolet,Silverado 1500 Limited Custom,Gasoline,Automatic,None reported,37698.0,46697.873611111114,8999.873611111114
+2015,1800,Dodge,Challenger SRT Hellcat,Gasoline,A/T,None reported,64990.0,102253.11527777779,37263.11527777779
+2023,7578,Kia,Niro EX,Hybrid,Automatic,None reported,31113.0,46586.78263888889,15473.782638888893
+2023,1800,Ford,Bronco Outer Banks,Gasoline,10-Speed A/T,,54900.0,64862.752321428576,9962.752321428576
+2021,28567,Toyota,4Runner Venture Special Edition,Gasoline,Automatic,None reported,44775.0,45154.94166666667,379.941666666673
+2015,56675,Chevrolet,Camaro 2LT,Gasoline,Transmission w/Dual Shift Mode,None reported,19750.0,25561.646666666664,5811.646666666664
+2018,66281,Ford,F-350 Lariat,Diesel,Transmission w/Dual Shift Mode,None reported,63500.0,60926.966666666674,2573.0333333333256
+2007,114528,BMW,750 Li,Gasoline,A/T,None reported,9000.0,14373.424047619048,5373.424047619048
+2016,51354,Mercedes-Benz,G-Class G 550 4MATIC,Gasoline,7-Speed A/T,None reported,73000.0,35738.55027777778,37261.44972222222
+2012,82046,Mercedes-Benz,E-Class E 350,Gasoline,7-Speed A/T,None reported,13999.0,18465.987896825398,4466.987896825398
+2022,1240,Dodge,Challenger R/T Scat Pack,Gasoline,8-Speed Automatic,None reported,53900.0,103283.57,49383.57000000001
+2015,16000,Mercedes-Benz,SLK-Class SLK 350,Gasoline,7-Speed A/T,At least 1 accident or damage reported,30500.0,64414.54138888889,33914.54138888889
+2023,7000,BMW,X6 M Base,Gasoline,Transmission w/Dual Shift Mode,None reported,144900.0,76592.23194444443,68307.76805555557
+2021,31729,Ford,Bronco Sport Big Bend,Gasoline,8-Speed Automatic,At least 1 accident or damage reported,29614.0,32058.55154761906,2444.5515476190594
+2010,232000,Ford,F-150 XLT SuperCab,Gasoline,A/T,None reported,3000.0,5939.634722222223,2939.634722222223
+2021,33500,Subaru,Outback Touring XT,Gasoline,CVT Transmission,None reported,34000.0,35404.18055555555,1404.1805555555475
+2012,207100,Ford,F-150 XLT,Gasoline,6-Speed A/T,At least 1 accident or damage reported,15000.0,16281.636111111111,1281.636111111111
+2017,157272,RAM,3500 SLT,Diesel,6-Speed A/T,At least 1 accident or damage reported,32999.0,36775.63194444445,3776.6319444444525
+2008,100868,Lexus,LS 460 Base,Gasoline,8-Speed A/T,None reported,15397.0,21294.18194444444,5897.181944444441
+2005,122961,Chevrolet,SSR Base,Gasoline,4-Speed Automatic,None reported,20995.0,16051.466666666669,4943.533333333331
+2020,21240,Land,Rover Discovery Sport SE R-Dynamic,Gasoline,Automatic,None reported,37998.0,43986.255615079375,5988.255615079375
+1993,231500,Toyota,Land Cruiser Base,–,A/T,None reported,29500.0,11936.297222222223,17563.702777777777
+2023,2636,Mazda,CX-30 Premium Package,Gasoline,6-Speed Automatic,None reported,28535.0,48488.439722222225,19953.439722222225
+2006,152000,Lexus,GX 470 Base,Gasoline,A/T,At least 1 accident or damage reported,13995.0,8386.189999999999,5608.810000000001
+2021,15350,Cadillac,Escalade Premium Luxury Platinum,Gasoline,10-Speed A/T,None reported,93500.0,89564.37444444445,3935.6255555555545
+2021,24000,Ford,Mustang Mach-E California Route 1,,1-Speed A/T,None reported,38000.0,47857.25249999999,9857.252499999988
+2012,49000,Porsche,Panamera S,Gasoline,7-Speed A/T,,41500.0,57937.87083333333,16437.870833333327
+2020,78700,Mazda,Mazda6 Touring,Gasoline,A/T,None reported,18000.0,30394.716666666667,12394.716666666667
+2001,139000,Chevrolet,S-10 LS Crew Cab,Gasoline,A/T,None reported,7000.0,14493.52361111111,7493.52361111111
+2016,42600,Nissan,370Z NISMO Tech,Gasoline,7-Speed A/T,At least 1 accident or damage reported,31950.0,31806.093333333338,143.9066666666622
+2005,97146,Chevrolet,Avalanche 1500 LS,E85 Flex Fuel,Transmission Overdrive Switch,At least 1 accident or damage reported,7999.0,13302.981944444444,5303.981944444444
+2018,53000,Audi,A5 2.0T Premium,Gasoline,A/T,At least 1 accident or damage reported,28000.0,27985.69444444444,14.305555555558385
+2018,84224,Chevrolet,Suburban Premier,Gasoline,6-Speed Automatic,None reported,43775.0,35065.92916666667,8709.070833333331
+2016,46102,Mercedes-Benz,GL-Class GL 550 4MATIC,Gasoline,7-Speed A/T,None reported,35300.0,43043.85869708995,7743.858697089949
+2001,119900,Honda,S2000 Base,Gasoline,6-Speed M/T,At least 1 accident or damage reported,18000.0,20722.55277777778,2722.552777777779
+2023,4624,Jaguar,F-PACE S,Gasoline,Automatic,None reported,56998.0,47828.4536111111,9169.546388888899
+2015,78124,Audi,S3 2.0T Premium Plus,Gasoline,6-Speed A/T,None reported,21500.0,26926.531944444447,5426.531944444447
+2017,38957,Tesla,Model S 100D,,1-Speed A/T,None reported,46750.0,31143.14138888889,15606.85861111111
+2018,93000,Subaru,Impreza 2.0i,Gasoline,CVT Transmission,At least 1 accident or damage reported,16000.0,25764.14662698413,9764.14662698413
+2009,166200,Ford,Ranger Sport SuperCab,Gasoline,A/T,At least 1 accident or damage reported,6999.0,11931.544444444447,4932.544444444447
+2023,16200,Mazda,CX-50 2.5 Turbo Premium Package,Gasoline,6-Speed A/T,None reported,36900.0,38493.169742063496,1593.1697420634955
+2020,76313,Jeep,Wrangler Unlimited Sahara,Gasoline,8-Speed Automatic,None reported,35234.0,36021.22555555555,787.225555555553
+2011,118000,Jeep,Grand Cherokee Laredo,Gasoline,A/T,At least 1 accident or damage reported,12500.0,10803.512499999999,1696.487500000001
+2019,18997,MINI,Countryman Cooper S,Gasoline,Transmission w/Dual Shift Mode,None reported,26750.0,47588.788354700846,20838.788354700846
+2019,54000,Toyota,RAV4 Hybrid XLE,Hybrid,CVT Transmission,None reported,33000.0,38045.82861111111,5045.828611111108
+2022,250,Audi,Q4 e-tron 50 Premium Plus,,1-Speed A/T,None reported,52000.0,83588.5611111111,31588.561111111107
+2012,77000,Audi,A5 2.0T Premium Plus,Gasoline,8-Speed A/T,None reported,13800.0,25304.15833333333,11504.15833333333
+2017,71924,Ford,Escape SE,Gasoline,A/T,None reported,13700.0,33228.45972222222,19528.459722222222
+2007,116600,Lexus,GX 470 Base,Gasoline,5-Speed A/T,None reported,19975.0,12615.624206349206,7359.375793650794
+2017,79884,Acura,MDX 3.5L w/Advance & Entertainment Pkgs,Gasoline,9-Speed Automatic,At least 1 accident or damage reported,24840.0,29783.04972222222,4943.049722222218
+2020,53750,Lexus,RX 350 F Sport Performance,Gasoline,A/T,None reported,32600.0,44368.14555555556,11768.145555555559
+2021,45303,Mazda,CX-30 Premium Package,Gasoline,6-Speed Automatic,None reported,25382.0,29300.136984126988,3918.136984126988
+2016,19987,Ferrari,FF Base,Gasoline,7-Speed A/T,None reported,149900.0,175027.65319444443,25127.65319444443
+2012,90742,Honda,Crosstour EX-L,Gasoline,A/T,None reported,12980.0,19065.549444444438,6085.5494444444375
+2015,125000,BMW,428 i xDrive,Gasoline,A/T,None reported,15000.0,24384.831388888884,9384.831388888884
+2018,53705,Mercedes-Benz,E-Class E 300 4MATIC,Gasoline,A/T,At least 1 accident or damage reported,25900.0,45210.50753968254,19310.50753968254
+2020,37869,Lexus,LC 500 Base,Gasoline,10-Speed Automatic,None reported,75950.0,49947.26444444444,26002.735555555562
+2019,22000,Porsche,911 Turbo S,Gasoline,7-Speed A/T,None reported,174900.0,100544.37000000001,74355.62999999999
+2021,11102,BMW,X6 M Base,Gasoline,8-Speed A/T,None reported,101000.0,85446.49999999999,15553.500000000015
+2021,1850,Lincoln,Corsair Grand Touring,Plug-In Hybrid,CVT Transmission,None reported,49000.0,52919.908611111125,3919.9086111111246
+2015,76000,Subaru,WRX Limited,Gasoline,6-Speed M/T,None reported,21000.0,21625.30527777778,625.3052777777812
+2022,10500,Ford,Explorer ST,Gasoline,Transmission w/Dual Shift Mode,,50000.0,60640.434188034196,10640.434188034196
+2001,122000,Toyota,Celica GT,Gasoline,5-Speed M/T,None reported,7800.0,15443.082777777778,7643.082777777778
+2021,72903,BMW,X6 xDrive40i,Hybrid,SCHEDULED FOR OR IN PRODUCTION,At least 1 accident or damage reported,53998.0,40443.04527777778,13554.954722222217
+2016,3254,Lamborghini,Aventador LP700-4,Gasoline,7-Speed Automatic with Auto-Shift,None reported,399900.0,390666.3187037036,9233.681296296418
+2019,36526,GMC,Yukon Denali,Gasoline,10-Speed A/T,None reported,57850.0,50746.27583333334,7103.72416666666
+2015,30300,Mercedes-Benz,E-Class E 400,Gasoline,A/T,At least 1 accident or damage reported,29000.0,44432.987499999996,15432.987499999996
+2005,65750,Porsche,Boxster S,Gasoline,A/T,None reported,21750.0,40701.795277777775,18951.795277777775
+2016,56235,BMW,M3 Base,Gasoline,6-Speed M/T,None reported,50500.0,49521.45932539682,978.5406746031804
+2011,20000,Lotus,Evora 2+2,Gasoline,6-Speed M/T,None reported,51000.0,46468.633055555554,4531.366944444446
+2023,39517,Chevrolet,Tahoe RST,Gasoline,10-Speed Automatic,At least 1 accident or damage reported,67190.0,51221.47083333333,15968.529166666667
+2020,22200,Chrysler,Pacifica Launch Edition,Gasoline,9-Speed A/T,None reported,36800.0,37552.500555555554,752.5005555555545
+2021,22400,Lexus,LC 500 Base,Gasoline,A/T,None reported,81900.0,49738.20305555555,32161.796944444453
+2023,2600,Bentley,Bentayga S,Gasoline,8-Speed Automatic,None reported,239995.0,284187.15722222225,44192.157222222246
+2007,136400,Mitsubishi,Eclipse Spyder GT,Gasoline,5-Speed A/T,At least 1 accident or damage reported,6750.0,9935.720833333335,3185.7208333333347
+2022,22564,Honda,Pilot Black Edition,Gasoline,Automatic,None reported,44998.0,46318.977777777785,1320.9777777777854
+2016,41615,Volkswagen,e-Golf SE,,1-Speed A/T,None reported,12000.0,24941.3,12941.3
+2022,12000,Ford,Bronco Outer Banks Advanced,Gasoline,10-Speed A/T,At least 1 accident or damage reported,65999.0,56667.19638888888,9331.803611111121
+2023,5182,Kia,Seltos S,Gasoline,A/T,None reported,32500.0,46338.10277777779,13838.102777777793
+2009,97615,Volvo,S80 T6,Gasoline,6-Speed A/T,None reported,10500.0,15164.538888888887,4664.5388888888865
+2019,44460,Ford,F-150 XLT,Gasoline,10-Speed A/T,None reported,34500.0,39324.19999999999,4824.19999999999
+2001,64776,Chevrolet,Camaro Base,Gasoline,A/T,None reported,7500.0,16015.094444444449,8515.094444444449
+2013,115000,GMC,Acadia SLT-2,Gasoline,6-Speed A/T,None reported,14000.0,18097.111944444438,4097.1119444444375
+2013,134000,Lincoln,Navigator Base,E85 Flex Fuel,6-Speed A/T,None reported,21500.0,12614.751388888888,8885.248611111112
+2021,23292,Chevrolet,Suburban High Country,Gasoline,10-Speed A/T,None reported,73500.0,57183.255555555545,16316.744444444455
+2018,32199,Toyota,4Runner SR5,Gasoline,A/T,None reported,35500.0,31379.79968253969,4120.200317460309
+2017,79950,MINI,Clubman Cooper S ALL4,Gasoline,A/T,None reported,17390.0,30531.89305555555,13141.893055555549
+2008,202000,Audi,A6 3.2 quattro,Gasoline,A/T,At least 1 accident or damage reported,5700.0,11047.466666666665,5347.466666666665
+2016,76200,Porsche,Cayenne S,Gasoline,Transmission w/Dual Shift Mode,None reported,42000.0,43297.368333333325,1297.3683333333247
+2016,99915,Land,Rover Range Rover Sport Supercharged HSE,Gasoline,A/T,At least 1 accident or damage reported,26500.0,22861.077222222226,3638.922777777774
+2021,22185,Nissan,GT-R Premium,Gasoline,6-Speed Automatic with Auto-Shift,None reported,131999.0,72575.61805555556,59423.38194444444
+2017,73120,Subaru,WRX Limited,Gasoline,CVT Transmission,At least 1 accident or damage reported,19950.0,21791.12722222222,1841.1272222222215
+2015,116210,GMC,Sierra 2500 SLE,E85 Flex Fuel,Transmission Overdrive Switch,None reported,31900.0,23974.129166666666,7925.870833333334
+2016,101387,Ford,Edge Titanium,Gasoline,6-Speed A/T,At least 1 accident or damage reported,16000.0,19464.41333333333,3464.4133333333302
+2007,37216,Toyota,Camry Solara SLE,Gasoline,A/T,At least 1 accident or damage reported,14995.0,15520.612500000001,525.6125000000011
+2014,169500,Chevrolet,Suburban 1500 LT,E85 Flex Fuel,A/T,None reported,15000.0,16065.119444444446,1065.1194444444463
+2012,26930,Nissan,Leaf SL,,1-Speed A/T,None reported,6700.0,25265.06722222222,18565.06722222222
+2020,74725,MINI,Countryman Cooper,Gasoline,7-Speed Automatic with Auto-Shift,None reported,21612.0,50643.394444444435,29031.394444444435
+2014,127500,Mercedes-Benz,SL-Class SL 550,Gasoline,Transmission w/Dual Shift Mode,None reported,29000.0,21669.0001984127,7330.999801587299
+2020,68000,Lincoln,Navigator Reserve,Gasoline,10-Speed A/T,At least 1 accident or damage reported,55999.0,47687.808333333334,8311.191666666666
+2004,56600,Mercury,Marauder Base,Gasoline,Transmission Overdrive Switch,None reported,23000.0,16159.048214285713,6840.951785714287
+2018,61000,BMW,M240 i,Gasoline,6-Speed M/T,At least 1 accident or damage reported,34000.0,32443.653611111113,1556.3463888888873
+2008,10900,Porsche,911 Turbo Cabriolet,Gasoline,6-Speed M/T,None reported,129000.0,111256.68509259258,17743.314907407417
+2017,50011,Subaru,Crosstrek 2.0i Premium,Gasoline,A/T,At least 1 accident or damage reported,21495.0,30969.155277777776,9474.155277777776
+2019,52000,Nissan,NV200 S,Gasoline,CVT Transmission,At least 1 accident or damage reported,19500.0,31766.543055555554,12266.543055555554
+2013,89700,Cadillac,ATS 3.6L Luxury,Gasoline,6-Speed A/T,None reported,17999.0,16473.2125,1525.7874999999985
+2022,30000,Tesla,Model Y Performance,,A/T,None reported,51999.0,61358.343240740745,9359.343240740745
+1999,130000,Mazda,MX-5 Miata Base,Gasoline,A/T,At least 1 accident or damage reported,9000.0,6937.970648148149,2062.029351851851
+2018,69641,Toyota,Camry Hybrid XLE,Hybrid,CVT Transmission,At least 1 accident or damage reported,23995.0,32244.193611111103,8249.193611111103
+2021,36311,Volkswagen,Atlas 3.6L SEL Premium,Gasoline,8-Speed Automatic,None reported,39127.0,40633.07694444445,1506.0769444444522
+2019,32268,Ford,F-250 XLT,E85 Flex Fuel,6-Speed A/T,None reported,46500.0,44057.701388888876,2442.298611111124
+2012,102000,Volvo,XC60 3.2,Gasoline,6-Speed A/T,None reported,10800.0,18456.55238095238,7656.55238095238
+2019,62660,Kia,Optima LX,Gasoline,A/T,None reported,16500.0,26395.891666666666,9895.891666666666
+1993,120644,Mercury,Capri XR2,–,5-Speed M/T,None reported,4200.0,14139.094444444441,9939.094444444441
+2013,161933,Ford,Fusion Hybrid SE,Hybrid,Automatic CVT,None reported,7945.0,12202.527777777776,4257.527777777776
+2012,137273,Audi,A5 2.0T Premium,Gasoline,A/T,None reported,11000.0,11174.623690476192,174.62369047619177
+2021,18100,Audi,S5 3.0T Premium,Gasoline,8-Speed A/T,None reported,51800.0,47483.695833333324,4316.304166666676
+2022,21057,BMW,M8 Gran Coupe Competition,Gasoline,Transmission w/Dual Shift Mode,None reported,99800.0,61362.0861111111,38437.9138888889
+2011,67998,Porsche,Cayman Base,Gasoline,6-Speed M/T,None reported,30000.0,46685.861111111124,16685.861111111124
+2022,15443,Tesla,Model X Long Range,,1-Speed A/T,None reported,84500.0,65787.65050505051,18712.349494949493
+2020,45000,Ford,Explorer XLT,Gasoline,10-Speed A/T,None reported,33500.0,42260.94944444445,8760.94944444445
+2015,167500,Chevrolet,Suburban 1500 LT,Gasoline,6-Speed A/T,None reported,18000.0,20991.665277777774,2991.6652777777745
+2021,28220,Ford,F-350 Lariat,Diesel,10-Speed A/T,None reported,73600.0,68465.97944444444,5134.0205555555585
+2017,182000,Ford,Expedition EL XLT,Gasoline,A/T,At least 1 accident or damage reported,16500.0,14582.640277777773,1917.359722222227
+2022,23850,Ford,F-350 Platinum,Diesel,10-Speed A/T,None reported,99750.0,69713.8313888889,30036.168611111105
+2021,30309,BMW,X7 xDrive40i,Hybrid,Automatic,None reported,63598.0,60447.84563492064,3150.154365079361
+2021,73846,Chevrolet,Suburban Premier,Gasoline,10-Speed Automatic,None reported,60995.0,53305.35388888889,7689.646111111113
+2009,142500,Toyota,Prius Touring,Hybrid,A/T,None reported,6999.0,12762.15972222222,5763.159722222221
+2017,53000,Land,Rover Range Rover Sport 5.0L Supercharged Dynamic,Gasoline,Transmission w/Dual Shift Mode,None reported,47500.0,40651.54940476191,6848.450595238093
+2005,86000,Toyota,Sequoia Limited,Gasoline,A/T,None reported,22500.0,11959.316111111111,10540.683888888889
+2014,78568,Lincoln,MKZ Hybrid Base,Hybrid,A/T,None reported,15500.0,19580.18833333334,4080.188333333339
+2017,67000,Toyota,Sequoia Limited,E85 Flex Fuel,6-Speed A/T,None reported,37999.0,28253.844444444447,9745.155555555553
+2017,80150,Jeep,Grand Cherokee Limited,Gasoline,8-Speed A/T,At least 1 accident or damage reported,22500.0,31396.281944444447,8896.281944444447
+2021,27654,BMW,X6 xDrive40i,Hybrid,Automatic,None reported,61998.0,52633.41646825398,9364.583531746022
+2004,229450,Toyota,Tundra SR5 Access Cab,Gasoline,A/T,None reported,8250.0,8177.118888888888,72.88111111111175
+2021,68050,Hyundai,Palisade SEL,Gasoline,8-Speed A/T,None reported,29600.0,29928.933055555557,328.9330555555571
+2004,134000,Jaguar,XJ8 Base,Gasoline,6-Speed A/T,At least 1 accident or damage reported,9500.0,18138.713888888888,8638.713888888888
+2019,60000,BMW,X5 xDrive40i,Gasoline,8-Speed A/T,None reported,36500.0,36981.037500000006,481.0375000000058
+2019,115000,Ford,Transit-350 XLT,Gasoline,A/T,None reported,39000.0,22933.82642857143,16066.173571428571
+2001,47885,Porsche,911 Carrera Cabriolet,Gasoline,6-Speed M/T,,31995.0,42474.66833333333,10479.668333333328
+2014,99999,Scion,tC Anniversary Edition,Gasoline,6-Speed M/T,None reported,10998.0,20557.304047619044,9559.304047619044
+2022,22000,Kia,EV6 GT-Line,,1-Speed A/T,None reported,45000.0,35408.779563492055,9591.220436507945
+2023,3158,Audi,RS 7 4.0T quattro,Gasoline,1-Speed Automatic,None reported,128900.0,66169.29527777778,62730.70472222222
+2014,125559,Buick,LaCrosse Leather,Gasoline,A/T,At least 1 accident or damage reported,11200.0,17213.579166666666,6013.579166666666
+2012,95816,Mercedes-Benz,E-Class E 350,Gasoline,7-Speed A/T,None reported,12000.0,16613.588888888884,4613.588888888884
+2013,800,Hyundai,Veloster Base,Gasoline,Transmission w/Dual Shift Mode,None reported,9800.0,47218.16212962964,37418.16212962964
+2015,54357,Ford,Escape SE,Gasoline,6-Speed A/T,None reported,16250.0,29243.98472222222,12993.98472222222
+2019,40000,Mercedes-Benz,AMG E 63 S 4MATIC,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,72000.0,74455.42333333332,2455.423333333325
+2019,45163,Ford,Ranger Lariat,Gasoline,10-Speed Automatic,None reported,35690.0,47658.714444444435,11968.714444444435
+2015,153800,Chevrolet,Suburban 1500 LT,E85 Flex Fuel,6-Speed A/T,At least 1 accident or damage reported,23000.0,23249.673611111113,249.67361111111313
+1998,160000,Toyota,Land Cruiser Base,Gasoline,4-Speed A/T,At least 1 accident or damage reported,12490.0,21435.122222222228,8945.122222222228
+2014,65000,Toyota,4Runner Limited,Gasoline,A/T,None reported,27999.0,23558.673194444447,4440.326805555553
+2018,65680,Land,Rover Range Rover Velar P250 SE R-Dynamic,Gasoline,A/T,At least 1 accident or damage reported,34900.0,41741.886468253964,6841.886468253964
+2013,52000,BMW,328 i xDrive,Gasoline,Transmission w/Dual Shift Mode,None reported,17500.0,27549.10944444445,10049.10944444445
+2007,7800,Pontiac,Solstice GXP,Gasoline,5-Speed A/T,None reported,19000.0,36109.05972222222,17109.05972222222
+2022,5800,Ford,Mustang Mach-E Premium,,1-Speed A/T,None reported,42500.0,58314.348611111105,15814.348611111105
+2021,62257,Chevrolet,Silverado 1500 LTZ,Gasoline,8-Speed Automatic,None reported,42590.0,34501.71210317461,8088.287896825394
+2019,88000,RAM,ProMaster 2500 High Roof,Gasoline,6-Speed A/T,At least 1 accident or damage reported,39900.0,34505.21944444444,5394.780555555561
+2023,265,Porsche,911 GT3,Gasoline,6-Speed Manual,None reported,279950.0,289053.9277777778,9103.927777777775
+2004,315000,Ford,F-250 XL Crew Cab Super Duty,Diesel,A/T,None reported,9200.0,17440.58833333333,8240.58833333333
+2016,143290,Mercedes-Benz,Sprinter 2500,Diesel,A/T,None reported,33490.0,35075.73944444444,1585.7394444444435
+2013,129858,Subaru,BRZ Limited,Gasoline,6-Speed A/T,At least 1 accident or damage reported,13490.0,10914.058333333332,2575.9416666666675
+2016,62500,BMW,M4 Base,Gasoline,7-Speed A/T,At least 1 accident or damage reported,40500.0,36092.03194444445,4407.968055555553
+2020,27500,Tesla,Model Y Performance,,A/T,None reported,44000.0,57394.552824074075,13394.552824074075
+2001,220000,Volkswagen,Eurovan MV,Gasoline,A/T,None reported,5500.0,6290.930753968255,790.930753968255
+2016,44000,Mercedes-Benz,AMG GLE AMG GLE 63 S-Model 4MATIC,Gasoline,7-Speed A/T,None reported,46599.0,45053.293697089954,1545.7063029100464
+2009,113000,Mazda,CX-7 Sport,Gasoline,6-Speed A/T,None reported,5499.0,14656.740277777779,9157.740277777779
+2015,25786,Jaguar,F-TYPE S,Gasoline,8-Speed A/T,None reported,38500.0,46277.723888888904,7777.723888888904
+2015,60251,Audi,Q5 3.0T Premium Plus,Gasoline,A/T,At least 1 accident or damage reported,19000.0,33001.23333333334,14001.233333333337
+2015,108044,Toyota,Tundra SR5,Gasoline,6-Speed Automatic,None reported,31380.0,21153.191666666666,10226.808333333334
+2013,89190,Acura,TL Technology,Gasoline,6-Speed A/T,At least 1 accident or damage reported,15499.0,21130.14194444445,5631.141944444451
+2020,23430,BMW,M760 M760i xDrive,Gasoline,Automatic,None reported,80998.0,55976.624007936516,25021.375992063484
+2018,8940,Audi,R8 5.2 V10,Gasoline,7-Speed Automatic with Auto-Shift,None reported,144900.0,133077.1063888889,11822.893611111096
+2003,9260,Mazda,MX-5 Miata Base,Gasoline,5-Speed M/T,None reported,22000.0,36738.716468253966,14738.716468253966
+2019,42626,Dodge,Charger Scat Pack,Gasoline,8-Speed A/T,None reported,42000.0,41078.749960317466,921.2500396825344
+2022,16156,Toyota,Avalon Limited,Gasoline,8-Speed Automatic,None reported,39390.0,40623.09930555556,1233.099305555559
+2023,278,Lamborghini,Huracan Tecnica Coupe,Gasoline,Automatic,None reported,359991.0,282222.64370370365,77768.35629629635
+2019,67000,Mercedes-Benz,CLS 450 Base,Hybrid,Transmission w/Dual Shift Mode,None reported,44500.0,37863.23222222222,6636.767777777779
+2016,94300,Ford,F-250 XLT,E85 Flex Fuel,6-Speed A/T,At least 1 accident or damage reported,28999.0,27498.906944444447,1500.0930555555533
+2012,47245,Honda,Civic Si,Gasoline,6-Speed M/T,None reported,19600.0,31203.293888888886,11603.293888888886
+2018,13500,Chevrolet,Camaro ZL1,Gasoline,6-Speed M/T,At least 1 accident or damage reported,54000.0,55748.72242063493,1748.7224206349274
+2011,175000,Honda,Pilot EX-L,Gasoline,5-Speed A/T,None reported,9000.0,9573.823888888886,573.8238888888864
+1994,90000,Cadillac,DeVille Base,–,A/T,At least 1 accident or damage reported,2990.0,7102.389722222223,4112.389722222223
+2023,6090,Cadillac,CT5 Premium Luxury,Gasoline,A/T,None reported,46900.0,79263.11250000002,32363.112500000017
+2016,28000,BMW,340 i,Gasoline,6-Speed M/T,None reported,36995.0,39582.423888888894,2587.423888888894
+2022,10500,Jeep,Wrangler Unlimited 4xe Sahara,Plug-In Hybrid,8-Speed A/T,None reported,49999.0,46939.81865079364,3059.1813492063593
+2016,89000,Volkswagen,Golf GTI 2.0T S 4-Door,Gasoline,6-Speed M/T,None reported,14500.0,27108.815277777776,12608.815277777776
+2018,29475,Dodge,Challenger SRT Hellcat,Gasoline,8-Speed A/T,None reported,62999.0,44585.56333333333,18413.43666666667
+2018,80500,Maserati,Ghibli S Q4 GranSport,Gasoline,8-Speed A/T,None reported,34900.0,33818.6036111111,1081.3963888888975
+2013,153250,Dodge,Dart SE,Gasoline,6-Speed A/T,None reported,4399.0,11144.281944444443,6745.281944444443
+2007,137333,Hummer,H3 Base,Gasoline,4-Speed A/T,At least 1 accident or damage reported,10000.0,21064.55277777778,11064.552777777779
+2016,25500,BMW,M6 Base,Gasoline,7-Speed A/T,None reported,55000.0,47512.3525,7487.647499999999
+2014,86000,Toyota,FJ Cruiser Base,Gasoline,5-Speed A/T,None reported,41500.0,21184.569722222226,20315.430277777774
+2019,9111,Chevrolet,Camaro 1LT,Gasoline,8-Speed Automatic,None reported,27599.0,54797.34019841269,27198.34019841269
+2021,35000,Audi,A5 Sportback S line Premium Plus,Hybrid,7-Speed A/T,None reported,37499.0,49355.178888888884,11856.178888888884
+2009,180036,Jeep,Wrangler Unlimited Sahara,Gasoline,A/T,At least 1 accident or damage reported,9100.0,12129.977777777776,3029.9777777777763
+2022,8000,BMW,X7 xDrive40i,Hybrid,A/T,None reported,85000.0,62586.21666666667,22413.783333333333
+2013,65000,Toyota,Tacoma PreRunner,Gasoline,A/T,None reported,20500.0,19665.61861111111,834.3813888888908
+2019,48879,Chevrolet,Tahoe Premier,Gasoline,Automatic,None reported,49573.0,39951.39361111111,9621.60638888889
+2017,39071,Audi,RS 7 4.0T Performance Prestige,Gasoline,8-Speed Automatic,None reported,67900.0,43429.54712962964,24470.45287037036
+2012,122000,Mercedes-Benz,C-Class C 250 Luxury,Gasoline,7-Speed A/T,None reported,15000.0,14280.744444444443,719.2555555555573
+2008,100000,Lexus,LS 460 L,Gasoline,A/T,At least 1 accident or damage reported,11500.0,14329.9125,2829.9125000000004
+2017,117000,Chevrolet,Suburban LT,Gasoline,6-Speed A/T,None reported,27000.0,29779.397222222222,2779.397222222222
+2024,124,BMW,M3 CS,Gasoline,Transmission w/Dual Shift Mode,None reported,145000.0,83617.48768518517,61382.51231481483
+2019,30000,Subaru,Impreza 2.0i,Gasoline,CVT Transmission,At least 1 accident or damage reported,21250.0,28478.679166666665,7228.679166666665
+2013,87066,Audi,A7 3.0T Prestige,Gasoline,8-Speed A/T,None reported,20999.0,20812.86388888889,186.13611111111095
+2020,14065,Toyota,C-HR LE,Gasoline,Automatic CVT,At least 1 accident or damage reported,27671.0,35051.445,7380.445
+2000,194277,Nissan,Maxima GLE,Gasoline,A/T,At least 1 accident or damage reported,2300.0,11949.937777777779,9649.937777777779
+2017,72700,BMW,X5 xDrive35i,Gasoline,A/T,None reported,27499.0,21250.74345238095,6248.25654761905
+2009,57000,Mazda,RX-8 R3,Gasoline,6-Speed M/T,None reported,14000.0,19636.577222222222,5636.577222222222
+2017,69431,Lincoln,MKX Black Label,Gasoline,6-Speed A/T,None reported,26500.0,28610.33194444444,2110.3319444444387
+2022,7738,Subaru,WRX Premium,Gasoline,Transmission w/Dual Shift Mode,At least 1 accident or damage reported,33000.0,49010.83935185184,16010.839351851842
+2018,50000,Porsche,718 Boxster S,Gasoline,A/T,At least 1 accident or damage reported,55000.0,42498.06984126985,12501.930158730152
+2022,8794,Jeep,Gladiator Rubicon,Gasoline,A/T,None reported,54000.0,52309.6888888889,1690.3111111110993
+2023,2200,Maserati,Grecale Modena,Hybrid,Transmission w/Dual Shift Mode,None reported,75000.0,147810.25722222216,72810.25722222216
+2019,6700,Porsche,718 Boxster Base,Gasoline,7-Speed A/T,None reported,63000.0,159454.2258333333,96454.2258333333
+2019,52300,Land,Rover Range Rover Sport HSE,Gasoline,Transmission w/Dual Shift Mode,None reported,49900.0,52380.37666666666,2480.3766666666634
+2015,134500,Chevrolet,Tahoe LTZ,Gasoline,A/T,None reported,28000.0,23940.05,4059.9500000000007
